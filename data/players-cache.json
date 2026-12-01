@@ -102,7 +102,7 @@
   "11439": {
     "name": "Jaleel McLaughlin",
     "pos": "RB",
-    "team": "CLE"
+    "team": "LAC"
   },
   "11557": {
     "name": "Joe Milton",
@@ -474,6 +474,11 @@
     "pos": "RB",
     "team": "MIA"
   },
+  "12496": {
+    "name": "Tai Felton",
+    "pos": "WR",
+    "team": "MIN"
+  },
   "12497": {
     "name": "Tory Horton",
     "pos": "WR",
@@ -668,6 +673,11 @@
     "name": "Konata Mumpfield",
     "pos": "WR",
     "team": "LAR"
+  },
+  "12773": {
+    "name": "DJ Uiagalelei",
+    "pos": "QB",
+    "team": "LAC"
   },
   "12969": {
     "name": "Lan Larison",
@@ -1069,6 +1079,11 @@
     "pos": "RB",
     "team": "NYG"
   },
+  "13670": {
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "team": "ARI"
+  },
   "13726": {
     "name": "Camden Brown",
     "pos": "WR",
@@ -1122,7 +1137,7 @@
   "2197": {
     "name": "Brandin Cooks",
     "pos": "WR",
-    "team": "FA"
+    "team": "SF"
   },
   "2216": {
     "name": "Mike Evans",
@@ -1312,7 +1327,7 @@
   "4574": {
     "name": "Cooper Rush",
     "pos": "QB",
-    "team": "TB"
+    "team": "FA"
   },
   "4663": {
     "name": "Austin Ekeler",
@@ -1427,7 +1442,7 @@
   "5870": {
     "name": "Daniel Jones",
     "pos": "QB",
-    "team": "FA"
+    "team": "ATL"
   },
   "5872": {
     "name": "Deebo Samuel Sr.",
@@ -1502,7 +1517,7 @@
   "6768": {
     "name": "Tua Tagovailoa",
     "pos": "QB",
-    "team": "ATL"
+    "team": "FA"
   },
   "6770": {
     "name": "Joe Burrow",
@@ -1542,7 +1557,7 @@
   "6803": {
     "name": "Brandon Aiyuk",
     "pos": "WR",
-    "team": "SF"
+    "team": "WAS"
   },
   "6804": {
     "name": "Jordan Love",
@@ -1607,7 +1622,7 @@
   "7039": {
     "name": "Cody White",
     "pos": "WR",
-    "team": "LV"
+    "team": "MIN"
   },
   "7049": {
     "name": "Jauan Jennings",
@@ -1807,7 +1822,7 @@
   "8129": {
     "name": "Dameon Pierce",
     "pos": "RB",
-    "team": "FA"
+    "team": "CHI"
   },
   "8130": {
     "name": "Trey McBride",
@@ -2102,7 +2117,7 @@
   "96": {
     "name": "Aaron Rodgers",
     "pos": "QB",
-    "team": "PIT"
+    "team": "FA"
   },
   "9753": {
     "name": "Zach Charbonnet",

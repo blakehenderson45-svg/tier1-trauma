@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-24T15:56:19.087551Z",
-  "next_dispatch_at": "2026-12-01T14:30:00Z",
+  "generated_at": "2026-12-01T16:29:36.634594Z",
+  "next_dispatch_at": "2026-12-08T14:30:00Z",
   "league": {
     "id": "1398719645564796928",
     "name": "Tier 1 Dynasty",
@@ -12,61 +12,61 @@
     "ffwrapped_url": "https://ffwrapped.com/?leagueId=1398719645564796928&view=weekly-report",
     "sleeper_url": "https://sleeper.com/leagues/1398719645564796928"
   },
-  "latest_week": 11,
+  "latest_week": 12,
   "upcoming": {
-    "week": 12,
+    "week": 13,
     "theme": {
-      "id": "black-friday",
-      "motif": "tag",
-      "holiday": "Black Friday & Cyber Monday",
-      "edition": "Black Friday Clearance",
-      "accent": "#EAB308"
+      "id": "december-kickoff",
+      "motif": "snowflake",
+      "holiday": "Giving Tuesday & December Freeze",
+      "edition": "December Code Blue",
+      "accent": "#38BDF8"
     },
     "matchups": [
       {
-        "matchup_id": 4,
+        "matchup_id": 5,
         "priority": 1,
         "stake": "Playoff Seeding Clash",
-        "favorite": "CeeDee's Nutz",
-        "edge": 12.73,
-        "blurb": "Heavyweight collision for Black Friday & Cyber Monday: #4 CeeDee's Nutz vs #6 Glock Purdy & Mac-10. Loser drops valuable bye/seeding leverage.",
+        "favorite": "Glock Purdy & Mac-10",
+        "edge": 7.87,
+        "blurb": "Heavyweight collision for Giving Tuesday & December Freeze: #3 Justin the Nix of time vs #5 Glock Purdy & Mac-10. Loser drops valuable bye/seeding leverage.",
         "team_a": {
-          "roster_id": 11,
-          "rank": 4,
-          "team_name": "CeeDee's Nutz",
-          "manager": "FockerRN",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-          "record": "7-4",
-          "streak": "W2",
-          "avg": 139.47
+          "roster_id": 8,
+          "rank": 3,
+          "team_name": "Justin the Nix of time",
+          "manager": "JThompson77",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+          "record": "8-4",
+          "streak": "L1",
+          "avg": 140.18
         },
         "team_b": {
           "roster_id": 4,
-          "rank": 6,
+          "rank": 5,
           "team_name": "Glock Purdy & Mac-10",
           "manager": "coop4157",
           "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
-          "record": "7-4",
-          "streak": "W3",
-          "avg": 131.64
+          "record": "8-4",
+          "streak": "W4",
+          "avg": 133.85
         }
       },
       {
         "matchup_id": 6,
         "priority": 2,
         "stake": "Bubble Survival",
-        "favorite": "Underdog vikings",
-        "edge": 3.72,
-        "blurb": "Must-win triage for #7 Underdog vikings (5-6). Drop this to Justin the Nix of time and the playoff door slams shut.",
+        "favorite": "Malone Wilson Flynn & Co",
+        "edge": 6.9,
+        "blurb": "Life-support week for Underdog vikings: beating #1 Malone Wilson Flynn & Co keeps the dream alive \u2014 losing sends them straight to Max PF math.",
         "team_a": {
-          "roster_id": 8,
-          "rank": 2,
-          "team_name": "Justin the Nix of time",
-          "manager": "JThompson77",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
-          "record": "8-3",
-          "streak": "W1",
-          "avg": 142.31
+          "roster_id": 2,
+          "rank": 1,
+          "team_name": "Malone Wilson Flynn & Co",
+          "manager": "tlaud52",
+          "avatar": "",
+          "record": "9-3",
+          "streak": "W4",
+          "avg": 147.35
         },
         "team_b": {
           "roster_id": 7,
@@ -74,55 +74,55 @@
           "team_name": "Underdog vikings",
           "manager": "Minnesotavikings26",
           "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
-          "record": "5-6",
-          "streak": "L2",
-          "avg": 137.51
+          "record": "6-6",
+          "streak": "W1",
+          "avg": 145.59
         }
       },
       {
         "matchup_id": 2,
-        "priority": 3,
-        "stake": "Trap Game / Massacre Watch",
-        "favorite": "Bijan Mustard",
-        "edge": 50.98,
-        "blurb": "Classic trap alert: #3 Bijan Mustard should handle #11 Dislocated Dreams (3-8), which means an upset would break the group chat.",
+        "priority": 2,
+        "stake": "Bubble Survival",
+        "favorite": "Hebrew Hammer",
+        "edge": 10.54,
+        "blurb": "Life-support week for AHHHLLL: beating #4 Hebrew Hammer keeps the dream alive \u2014 losing sends them straight to Max PF math.",
         "team_a": {
-          "roster_id": 10,
-          "rank": 3,
-          "team_name": "Bijan Mustard",
-          "manager": "JonnyRockets3",
-          "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
-          "record": "7-4",
-          "streak": "L1",
-          "avg": 140.72
+          "roster_id": 6,
+          "rank": 4,
+          "team_name": "Hebrew Hammer",
+          "manager": "gamosse2",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+          "record": "8-4",
+          "streak": "W1",
+          "avg": 135.96
         },
         "team_b": {
-          "roster_id": 3,
-          "rank": 11,
-          "team_name": "Dislocated Dreams",
-          "manager": "jwilhelm",
-          "avatar": "https://sleepercdn.com/uploads/25512fbe00a7eef62811dbfec9e2ba65.jpg",
-          "record": "3-8",
+          "roster_id": 5,
+          "rank": 8,
+          "team_name": "AHHHLLL",
+          "manager": "AHHHLLL",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204",
+          "record": "6-6",
           "streak": "W1",
-          "avg": 99.94
+          "avg": 122.16
         }
       },
       {
         "matchup_id": 1,
         "priority": 3,
         "stake": "Trap Game / Massacre Watch",
-        "favorite": "Hebrew Hammer",
-        "edge": 26.2,
-        "blurb": "David vs. Goliath on Black Friday & Cyber Monday week: Hebrew Hammer is hunting a routine W, while Eliquis Hurts is either playing spoiler or protecting 1.01.",
+        "favorite": "Bijan Mustard",
+        "edge": 49.45,
+        "blurb": "Classic trap alert: #2 Bijan Mustard should handle #12 Eliquis Hurts (2-10), which means an upset would break the group chat.",
         "team_a": {
-          "roster_id": 6,
-          "rank": 5,
-          "team_name": "Hebrew Hammer",
-          "manager": "gamosse2",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
-          "record": "7-4",
-          "streak": "L2",
-          "avg": 132.42
+          "roster_id": 10,
+          "rank": 2,
+          "team_name": "Bijan Mustard",
+          "manager": "JonnyRockets3",
+          "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
+          "record": "8-4",
+          "streak": "W1",
+          "avg": 142.85
         },
         "team_b": {
           "roster_id": 12,
@@ -130,55 +130,55 @@
           "team_name": "Eliquis Hurts",
           "manager": "aaalexia",
           "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
-          "record": "2-9",
-          "streak": "L3",
-          "avg": 101.73
+          "record": "2-10",
+          "streak": "L4",
+          "avg": 103.73
         }
       },
       {
-        "matchup_id": 5,
-        "priority": 4,
-        "stake": "Spoiler Alert",
-        "favorite": "Malone Wilson Flynn & Co",
-        "edge": 58.26,
-        "blurb": "No-excuses spot for Malone Wilson Flynn & Co against Maye's Way. Malone Wilson Flynn & Co enters with a +58.3 form edge over Maye's Way.",
+        "matchup_id": 3,
+        "priority": 3,
+        "stake": "Trap Game / Massacre Watch",
+        "favorite": "CeeDee's Nutz",
+        "edge": 41.55,
+        "blurb": "Classic trap alert: #6 CeeDee's Nutz should handle #11 Dislocated Dreams (3-9), which means an upset would break the group chat.",
         "team_a": {
-          "roster_id": 2,
-          "rank": 1,
-          "team_name": "Malone Wilson Flynn & Co",
-          "manager": "tlaud52",
-          "avatar": "",
-          "record": "8-3",
-          "streak": "W3",
-          "avg": 149.18
+          "roster_id": 11,
+          "rank": 6,
+          "team_name": "CeeDee's Nutz",
+          "manager": "FockerRN",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+          "record": "7-5",
+          "streak": "L1",
+          "avg": 139.28
         },
         "team_b": {
+          "roster_id": 3,
+          "rank": 11,
+          "team_name": "Dislocated Dreams",
+          "manager": "jwilhelm",
+          "avatar": "https://sleepercdn.com/uploads/25512fbe00a7eef62811dbfec9e2ba65.jpg",
+          "record": "3-9",
+          "streak": "L1",
+          "avg": 102.28
+        }
+      },
+      {
+        "matchup_id": 4,
+        "priority": 5,
+        "stake": "Cellar Bowl",
+        "favorite": "BTFU",
+        "edge": 5.96,
+        "blurb": "Kids' table main event: Maye's Way and BTFU square off in a matchup only the Max PF tracker truly loves.",
+        "team_a": {
           "roster_id": 9,
           "rank": 9,
           "team_name": "Maye's Way",
           "manager": "RealSlimBrady9",
           "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
-          "record": "4-7",
-          "streak": "L5",
-          "avg": 103.95
-        }
-      },
-      {
-        "matchup_id": 3,
-        "priority": 4,
-        "stake": "Spoiler Alert",
-        "favorite": "AHHHLLL",
-        "edge": 14.37,
-        "blurb": "No-excuses spot for AHHHLLL against BTFU. AHHHLLL enters with a +14.4 form edge over BTFU.",
-        "team_a": {
-          "roster_id": 5,
-          "rank": 8,
-          "team_name": "AHHHLLL",
-          "manager": "AHHHLLL",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204",
-          "record": "5-6",
-          "streak": "L1",
-          "avg": 121.33
+          "record": "4-8",
+          "streak": "L6",
+          "avg": 101.94
         },
         "team_b": {
           "roster_id": 1,
@@ -186,9 +186,9 @@
           "team_name": "BTFU",
           "manager": "EDRN45",
           "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
-          "record": "3-8",
-          "streak": "W2",
-          "avg": 110.75
+          "record": "3-9",
+          "streak": "L1",
+          "avg": 106.02
         }
       }
     ]
@@ -199,8 +199,8 @@
       "roster_id": 3,
       "team_name": "Dislocated Dreams",
       "manager": "jwilhelm",
-      "record": "3-8",
-      "max_pf": 1269.34,
+      "record": "3-9",
+      "max_pf": 1407.68,
       "basis": "Lowest Max PF (Non-Playoff)",
       "lottery": true
     },
@@ -209,8 +209,8 @@
       "roster_id": 9,
       "team_name": "Maye's Way",
       "manager": "RealSlimBrady9",
-      "record": "4-7",
-      "max_pf": 1376.88,
+      "record": "4-8",
+      "max_pf": 1460.9,
       "basis": "2nd-Lowest Max PF (Non-Playoff)",
       "lottery": true
     },
@@ -219,28 +219,28 @@
       "roster_id": 12,
       "team_name": "Eliquis Hurts",
       "manager": "aaalexia",
-      "record": "2-9",
-      "max_pf": 1412.3,
+      "record": "2-10",
+      "max_pf": 1572.9,
       "basis": "3rd-Lowest Max PF (Non-Playoff)",
       "lottery": true
     },
     {
       "pick": "1.04",
-      "roster_id": 5,
-      "team_name": "AHHHLLL",
-      "manager": "AHHHLLL",
-      "record": "5-6",
-      "max_pf": 1552.54,
+      "roster_id": 1,
+      "team_name": "BTFU",
+      "manager": "EDRN45",
+      "record": "3-9",
+      "max_pf": 1679.86,
       "basis": "4th-Lowest Max PF (Non-Playoff)",
       "lottery": true
     },
     {
       "pick": "1.05",
-      "roster_id": 1,
-      "team_name": "BTFU",
-      "manager": "EDRN45",
-      "record": "3-8",
-      "max_pf": 1604.12,
+      "roster_id": 5,
+      "team_name": "AHHHLLL",
+      "manager": "AHHHLLL",
+      "record": "6-6",
+      "max_pf": 1717.42,
       "basis": "5th-Lowest Max PF (Non-Playoff)",
       "lottery": true
     },
@@ -249,58 +249,58 @@
       "roster_id": 7,
       "team_name": "Underdog vikings",
       "manager": "Minnesotavikings26",
-      "record": "5-6",
-      "max_pf": 1725.18,
+      "record": "6-6",
+      "max_pf": 1976.66,
       "basis": "Highest Max PF (Non-Playoff)",
       "lottery": true
     },
     {
       "pick": "1.07",
-      "roster_id": 4,
-      "team_name": "Glock Purdy & Mac-10",
-      "manager": "coop4157",
-      "record": "7-4",
-      "max_pf": 1797.28,
+      "roster_id": 11,
+      "team_name": "CeeDee's Nutz",
+      "manager": "FockerRN",
+      "record": "7-5",
+      "max_pf": 1870.26,
       "basis": "Projected #6 Seed",
       "lottery": false
     },
     {
       "pick": "1.08",
-      "roster_id": 6,
-      "team_name": "Hebrew Hammer",
-      "manager": "gamosse2",
-      "record": "7-4",
-      "max_pf": 1695.86,
+      "roster_id": 4,
+      "team_name": "Glock Purdy & Mac-10",
+      "manager": "coop4157",
+      "record": "8-4",
+      "max_pf": 1989.6,
       "basis": "Projected #5 Seed",
       "lottery": false
     },
     {
       "pick": "1.09",
-      "roster_id": 11,
-      "team_name": "CeeDee's Nutz",
-      "manager": "FockerRN",
-      "record": "7-4",
-      "max_pf": 1729.74,
+      "roster_id": 6,
+      "team_name": "Hebrew Hammer",
+      "manager": "gamosse2",
+      "record": "8-4",
+      "max_pf": 1875.34,
       "basis": "Projected #4 Seed",
       "lottery": false
     },
     {
       "pick": "1.10",
-      "roster_id": 10,
-      "team_name": "Bijan Mustard",
-      "manager": "JonnyRockets3",
-      "record": "7-4",
-      "max_pf": 1828.1,
+      "roster_id": 8,
+      "team_name": "Justin the Nix of time",
+      "manager": "JThompson77",
+      "record": "8-4",
+      "max_pf": 2042.99,
       "basis": "Projected #3 Seed",
       "lottery": false
     },
     {
       "pick": "1.11",
-      "roster_id": 8,
-      "team_name": "Justin the Nix of time",
-      "manager": "JThompson77",
-      "record": "8-3",
-      "max_pf": 1892.94,
+      "roster_id": 10,
+      "team_name": "Bijan Mustard",
+      "manager": "JonnyRockets3",
+      "record": "8-4",
+      "max_pf": 2020.78,
       "basis": "Projected #2 Seed",
       "lottery": false
     },
@@ -309,8 +309,8 @@
       "roster_id": 2,
       "team_name": "Malone Wilson Flynn & Co",
       "manager": "tlaud52",
-      "record": "8-3",
-      "max_pf": 1911.52,
+      "record": "9-3",
+      "max_pf": 2062.98,
       "basis": "Projected #1 Seed",
       "lottery": false
     }
@@ -322,15 +322,15 @@
       "team_name": "Malone Wilson Flynn & Co",
       "manager": "tlaud52",
       "avatar": "",
-      "record": "8-3",
-      "streak": "W3",
-      "pf": 1640.96,
-      "max_pf": 1911.52,
-      "pa": 1230.46,
-      "efficiency": 85.85,
-      "all_play": "80-41",
-      "all_play_pct": 66.12,
-      "avg_score": 149.18,
+      "record": "9-3",
+      "streak": "W4",
+      "pf": 1768.22,
+      "max_pf": 2062.98,
+      "pa": 1310.28,
+      "efficiency": 85.71,
+      "all_play": "84-48",
+      "all_play_pct": 63.64,
+      "avg_score": 147.35,
       "best_week": {
         "week": 10,
         "points": 228.32
@@ -383,94 +383,28 @@
         {
           "week": 11,
           "points": 177.18
-        }
-      ]
-    },
-    {
-      "roster_id": 8,
-      "rank": 2,
-      "team_name": "Justin the Nix of time",
-      "manager": "JThompson77",
-      "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
-      "record": "8-3",
-      "streak": "W1",
-      "pf": 1565.36,
-      "max_pf": 1892.94,
-      "pa": 1222.22,
-      "efficiency": 82.69,
-      "all_play": "86-35",
-      "all_play_pct": 71.07,
-      "avg_score": 142.31,
-      "best_week": {
-        "week": 8,
-        "points": 191.02
-      },
-      "worst_week": {
-        "week": 11,
-        "points": 93.3
-      },
-      "weekly_scores": [
-        {
-          "week": 1,
-          "points": 150.28
         },
         {
-          "week": 2,
-          "points": 155.6
-        },
-        {
-          "week": 3,
-          "points": 148.8
-        },
-        {
-          "week": 4,
-          "points": 143.94
-        },
-        {
-          "week": 5,
-          "points": 171.76
-        },
-        {
-          "week": 6,
-          "points": 141.6
-        },
-        {
-          "week": 7,
-          "points": 129.72
-        },
-        {
-          "week": 8,
-          "points": 191.02
-        },
-        {
-          "week": 9,
-          "points": 121.44
-        },
-        {
-          "week": 10,
-          "points": 117.9
-        },
-        {
-          "week": 11,
-          "points": 93.3
+          "week": 12,
+          "points": 127.26
         }
       ]
     },
     {
       "roster_id": 10,
-      "rank": 3,
+      "rank": 2,
       "team_name": "Bijan Mustard",
       "manager": "JonnyRockets3",
       "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
-      "record": "7-4",
-      "streak": "L1",
-      "pf": 1547.92,
-      "max_pf": 1828.1,
-      "pa": 1442.1,
-      "efficiency": 84.67,
-      "all_play": "83-38",
-      "all_play_pct": 68.6,
-      "avg_score": 140.72,
+      "record": "8-4",
+      "streak": "W1",
+      "pf": 1714.2,
+      "max_pf": 2020.78,
+      "pa": 1570.02,
+      "efficiency": 84.83,
+      "all_play": "92-40",
+      "all_play_pct": 69.7,
+      "avg_score": 142.85,
       "best_week": {
         "week": 10,
         "points": 178.5
@@ -523,94 +457,102 @@
         {
           "week": 11,
           "points": 144.94
+        },
+        {
+          "week": 12,
+          "points": 166.28
         }
       ]
     },
     {
-      "roster_id": 11,
-      "rank": 4,
-      "team_name": "CeeDee's Nutz",
-      "manager": "FockerRN",
-      "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-      "record": "7-4",
-      "streak": "W2",
-      "pf": 1534.22,
-      "max_pf": 1729.74,
-      "pa": 1459.68,
-      "efficiency": 88.7,
-      "all_play": "87-34",
-      "all_play_pct": 71.9,
-      "avg_score": 139.47,
+      "roster_id": 8,
+      "rank": 3,
+      "team_name": "Justin the Nix of time",
+      "manager": "JThompson77",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+      "record": "8-4",
+      "streak": "L1",
+      "pf": 1682.12,
+      "max_pf": 2042.99,
+      "pa": 1456.68,
+      "efficiency": 82.34,
+      "all_play": "88-44",
+      "all_play_pct": 66.67,
+      "avg_score": 140.18,
       "best_week": {
-        "week": 10,
-        "points": 190.9
+        "week": 8,
+        "points": 191.02
       },
       "worst_week": {
-        "week": 5,
-        "points": 103.5
+        "week": 11,
+        "points": 93.3
       },
       "weekly_scores": [
         {
           "week": 1,
-          "points": 119.22
+          "points": 150.28
         },
         {
           "week": 2,
-          "points": 164.18
+          "points": 155.6
         },
         {
           "week": 3,
-          "points": 148.12
+          "points": 148.8
         },
         {
           "week": 4,
-          "points": 152.2
+          "points": 143.94
         },
         {
           "week": 5,
-          "points": 103.5
+          "points": 171.76
         },
         {
           "week": 6,
-          "points": 130.5
+          "points": 141.6
         },
         {
           "week": 7,
-          "points": 129.9
+          "points": 129.72
         },
         {
           "week": 8,
-          "points": 126.78
+          "points": 191.02
         },
         {
           "week": 9,
-          "points": 145.72
+          "points": 121.44
         },
         {
           "week": 10,
-          "points": 190.9
+          "points": 117.9
         },
         {
           "week": 11,
-          "points": 123.2
+          "points": 93.3
+        },
+        {
+          "week": 12,
+          "points": 116.76
         }
       ]
     },
     {
       "roster_id": 6,
-      "rank": 5,
+      "rank": 4,
       "team_name": "Hebrew Hammer",
       "manager": "gamosse2",
       "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
-      "record": "7-4",
-      "streak": "L2",
-      "pf": 1456.58,
-      "max_pf": 1695.86,
-      "pa": 1404.82,
-      "efficiency": 85.89,
-      "all_play": "71-50",
-      "all_play_pct": 58.68,
-      "avg_score": 132.42,
+      "record": "8-4",
+      "streak": "W1",
+      "pf": 1631.46,
+      "max_pf": 1875.34,
+      "pa": 1530.62,
+      "efficiency": 87.0,
+      "all_play": "81-51",
+      "all_play_pct": 61.36,
+      "avg_score": 135.96,
       "best_week": {
         "week": 1,
         "points": 192.3
@@ -663,24 +605,28 @@
         {
           "week": 11,
           "points": 107.48
+        },
+        {
+          "week": 12,
+          "points": 174.88
         }
       ]
     },
     {
       "roster_id": 4,
-      "rank": 6,
+      "rank": 5,
       "team_name": "Glock Purdy & Mac-10",
       "manager": "coop4157",
       "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
-      "record": "7-4",
-      "streak": "W3",
-      "pf": 1448.0,
-      "max_pf": 1797.28,
-      "pa": 1371.28,
-      "efficiency": 80.57,
-      "all_play": "72-49",
-      "all_play_pct": 59.5,
-      "avg_score": 131.64,
+      "record": "8-4",
+      "streak": "W4",
+      "pf": 1606.22,
+      "max_pf": 1989.6,
+      "pa": 1508.4,
+      "efficiency": 80.73,
+      "all_play": "80-52",
+      "all_play_pct": 60.61,
+      "avg_score": 133.85,
       "best_week": {
         "week": 1,
         "points": 160.9
@@ -733,6 +679,84 @@
         {
           "week": 11,
           "points": 152.94
+        },
+        {
+          "week": 12,
+          "points": 158.22
+        }
+      ]
+    },
+    {
+      "roster_id": 11,
+      "rank": 6,
+      "team_name": "CeeDee's Nutz",
+      "manager": "FockerRN",
+      "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+      "record": "7-5",
+      "streak": "L1",
+      "pf": 1671.34,
+      "max_pf": 1870.26,
+      "pa": 1617.9,
+      "efficiency": 89.36,
+      "all_play": "94-38",
+      "all_play_pct": 71.21,
+      "avg_score": 139.28,
+      "best_week": {
+        "week": 10,
+        "points": 190.9
+      },
+      "worst_week": {
+        "week": 5,
+        "points": 103.5
+      },
+      "weekly_scores": [
+        {
+          "week": 1,
+          "points": 119.22
+        },
+        {
+          "week": 2,
+          "points": 164.18
+        },
+        {
+          "week": 3,
+          "points": 148.12
+        },
+        {
+          "week": 4,
+          "points": 152.2
+        },
+        {
+          "week": 5,
+          "points": 103.5
+        },
+        {
+          "week": 6,
+          "points": 130.5
+        },
+        {
+          "week": 7,
+          "points": 129.9
+        },
+        {
+          "week": 8,
+          "points": 126.78
+        },
+        {
+          "week": 9,
+          "points": 145.72
+        },
+        {
+          "week": 10,
+          "points": 190.9
+        },
+        {
+          "week": 11,
+          "points": 123.2
+        },
+        {
+          "week": 12,
+          "points": 137.12
         }
       ]
     },
@@ -742,18 +766,18 @@
       "team_name": "Underdog vikings",
       "manager": "Minnesotavikings26",
       "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
-      "record": "5-6",
-      "streak": "L2",
-      "pf": 1512.6,
-      "max_pf": 1725.18,
-      "pa": 1428.36,
-      "efficiency": 87.68,
-      "all_play": "76-45",
-      "all_play_pct": 62.81,
-      "avg_score": 137.51,
+      "record": "6-6",
+      "streak": "W1",
+      "pf": 1747.06,
+      "max_pf": 1976.66,
+      "pa": 1545.12,
+      "efficiency": 88.38,
+      "all_play": "87-45",
+      "all_play_pct": 65.91,
+      "avg_score": 145.59,
       "best_week": {
-        "week": 3,
-        "points": 171.28
+        "week": 12,
+        "points": 234.46
       },
       "worst_week": {
         "week": 6,
@@ -803,6 +827,10 @@
         {
           "week": 11,
           "points": 117.18
+        },
+        {
+          "week": 12,
+          "points": 234.46
         }
       ]
     },
@@ -812,15 +840,15 @@
       "team_name": "AHHHLLL",
       "manager": "AHHHLLL",
       "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204",
-      "record": "5-6",
-      "streak": "L1",
-      "pf": 1334.66,
-      "max_pf": 1552.54,
-      "pa": 1440.54,
-      "efficiency": 85.97,
-      "all_play": "57-64",
-      "all_play_pct": 47.11,
-      "avg_score": 121.33,
+      "record": "6-6",
+      "streak": "W1",
+      "pf": 1465.94,
+      "max_pf": 1717.42,
+      "pa": 1494.48,
+      "efficiency": 85.36,
+      "all_play": "63-69",
+      "all_play_pct": 47.73,
+      "avg_score": 122.16,
       "best_week": {
         "week": 2,
         "points": 153.02
@@ -873,6 +901,10 @@
         {
           "week": 11,
           "points": 75.9
+        },
+        {
+          "week": 12,
+          "points": 131.28
         }
       ]
     },
@@ -882,15 +914,15 @@
       "team_name": "Maye's Way",
       "manager": "RealSlimBrady9",
       "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
-      "record": "4-7",
-      "streak": "L5",
-      "pf": 1143.42,
-      "max_pf": 1376.88,
-      "pa": 1330.52,
-      "efficiency": 83.04,
-      "all_play": "29-92",
-      "all_play_pct": 23.97,
-      "avg_score": 103.95,
+      "record": "4-8",
+      "streak": "L6",
+      "pf": 1223.24,
+      "max_pf": 1460.9,
+      "pa": 1457.78,
+      "efficiency": 83.73,
+      "all_play": "30-102",
+      "all_play_pct": 22.73,
+      "avg_score": 101.94,
       "best_week": {
         "week": 4,
         "points": 134.58
@@ -943,6 +975,10 @@
         {
           "week": 11,
           "points": 58.12
+        },
+        {
+          "week": 12,
+          "points": 79.82
         }
       ]
     },
@@ -952,22 +988,22 @@
       "team_name": "BTFU",
       "manager": "EDRN45",
       "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
-      "record": "3-8",
-      "streak": "W2",
-      "pf": 1218.3,
-      "max_pf": 1604.12,
-      "pa": 1437.08,
-      "efficiency": 75.95,
-      "all_play": "33-88",
-      "all_play_pct": 27.27,
-      "avg_score": 110.75,
+      "record": "3-9",
+      "streak": "L1",
+      "pf": 1272.24,
+      "max_pf": 1679.86,
+      "pa": 1568.36,
+      "efficiency": 75.73,
+      "all_play": "33-99",
+      "all_play_pct": 25.0,
+      "avg_score": 106.02,
       "best_week": {
         "week": 5,
         "points": 164.66
       },
       "worst_week": {
-        "week": 4,
-        "points": 85.34
+        "week": 12,
+        "points": 53.94
       },
       "weekly_scores": [
         {
@@ -1013,6 +1049,10 @@
         {
           "week": 11,
           "points": 109.8
+        },
+        {
+          "week": 12,
+          "points": 53.94
         }
       ]
     },
@@ -1022,15 +1062,15 @@
       "team_name": "Dislocated Dreams",
       "manager": "jwilhelm",
       "avatar": "https://sleepercdn.com/uploads/25512fbe00a7eef62811dbfec9e2ba65.jpg",
-      "record": "3-8",
-      "streak": "W1",
-      "pf": 1099.38,
-      "max_pf": 1269.34,
-      "pa": 1437.56,
-      "efficiency": 86.61,
-      "all_play": "28-93",
-      "all_play_pct": 23.14,
-      "avg_score": 99.94,
+      "record": "3-9",
+      "streak": "L1",
+      "pf": 1227.3,
+      "max_pf": 1407.68,
+      "pa": 1603.84,
+      "efficiency": 87.19,
+      "all_play": "33-99",
+      "all_play_pct": 25.0,
+      "avg_score": 102.28,
       "best_week": {
         "week": 4,
         "points": 140.76
@@ -1083,6 +1123,10 @@
         {
           "week": 11,
           "points": 84.44
+        },
+        {
+          "week": 12,
+          "points": 127.92
         }
       ]
     },
@@ -1092,15 +1136,15 @@
       "team_name": "Eliquis Hurts",
       "manager": "aaalexia",
       "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
-      "record": "2-9",
-      "streak": "L3",
-      "pf": 1119.0,
-      "max_pf": 1412.3,
-      "pa": 1415.78,
-      "efficiency": 79.23,
-      "all_play": "24-97",
-      "all_play_pct": 19.83,
-      "avg_score": 101.73,
+      "record": "2-10",
+      "streak": "L4",
+      "pf": 1244.8,
+      "max_pf": 1572.9,
+      "pa": 1590.66,
+      "efficiency": 79.14,
+      "all_play": "27-105",
+      "all_play_pct": 20.45,
+      "avg_score": 103.73,
       "best_week": {
         "week": 4,
         "points": 127.28
@@ -1153,6 +1197,10 @@
         {
           "week": 11,
           "points": 67.74
+        },
+        {
+          "week": 12,
+          "points": 125.8
         }
       ]
     }
@@ -2831,7 +2879,7 @@
                 "id": "5870",
                 "name": "Daniel Jones",
                 "pos": "QB",
-                "team": "FA",
+                "team": "ATL",
                 "points": 11.4
               }
             ]
@@ -4251,7 +4299,7 @@
                 "id": "96",
                 "name": "Aaron Rodgers",
                 "pos": "QB",
-                "team": "PIT",
+                "team": "FA",
                 "points": 22.68
               }
             ]
@@ -5556,7 +5604,7 @@
                 "id": "96",
                 "name": "Aaron Rodgers",
                 "pos": "QB",
-                "team": "PIT",
+                "team": "FA",
                 "points": 21.96
               },
               {
@@ -6631,7 +6679,7 @@
                 "id": "96",
                 "name": "Aaron Rodgers",
                 "pos": "QB",
-                "team": "PIT",
+                "team": "FA",
                 "points": 22.0
               },
               {
@@ -7605,7 +7653,7 @@
                 "id": "5870",
                 "name": "Daniel Jones",
                 "pos": "QB",
-                "team": "FA",
+                "team": "ATL",
                 "points": 13.76
               }
             ]
@@ -7720,7 +7768,7 @@
                 "id": "11439",
                 "name": "Jaleel McLaughlin",
                 "pos": "RB",
-                "team": "CLE",
+                "team": "LAC",
                 "points": 7.5
               }
             ]
@@ -7950,7 +7998,7 @@
                 "id": "96",
                 "name": "Aaron Rodgers",
                 "pos": "QB",
-                "team": "PIT",
+                "team": "FA",
                 "points": 16.02
               }
             ]
@@ -8204,7 +8252,7 @@
                 "id": "8129",
                 "name": "Dameon Pierce",
                 "pos": "RB",
-                "team": "FA",
+                "team": "CHI",
                 "points": 13.0
               },
               {
@@ -8964,7 +9012,7 @@
                 "id": "8129",
                 "name": "Dameon Pierce",
                 "pos": "RB",
-                "team": "FA",
+                "team": "CHI",
                 "points": 11.3
               },
               {
@@ -13062,7 +13110,7 @@
                 "id": "96",
                 "name": "Aaron Rodgers",
                 "pos": "QB",
-                "team": "PIT",
+                "team": "FA",
                 "points": 15.62
               },
               {
@@ -13975,7 +14023,7 @@
                 "id": "96",
                 "name": "Aaron Rodgers",
                 "pos": "QB",
-                "team": "PIT",
+                "team": "FA",
                 "points": 15.98
               }
             ]
@@ -14622,7 +14670,7 @@
           "record": "8-3",
           "streak": "W3",
           "pf": 1640.96,
-          "max_pf": 1911.52,
+          "max_pf": null,
           "pa": 1230.46,
           "all_play": "80-41",
           "all_play_pct": 66.12,
@@ -14640,7 +14688,7 @@
           "record": "8-3",
           "streak": "W1",
           "pf": 1565.36,
-          "max_pf": 1892.94,
+          "max_pf": null,
           "pa": 1222.22,
           "all_play": "86-35",
           "all_play_pct": 71.07,
@@ -14658,7 +14706,7 @@
           "record": "7-4",
           "streak": "L1",
           "pf": 1547.92,
-          "max_pf": 1828.1,
+          "max_pf": null,
           "pa": 1442.1,
           "all_play": "83-38",
           "all_play_pct": 68.6,
@@ -14676,7 +14724,7 @@
           "record": "7-4",
           "streak": "W2",
           "pf": 1534.22,
-          "max_pf": 1729.74,
+          "max_pf": null,
           "pa": 1459.68,
           "all_play": "87-34",
           "all_play_pct": 71.9,
@@ -14694,7 +14742,7 @@
           "record": "7-4",
           "streak": "L2",
           "pf": 1456.58,
-          "max_pf": 1695.86,
+          "max_pf": null,
           "pa": 1404.82,
           "all_play": "71-50",
           "all_play_pct": 58.68,
@@ -14712,7 +14760,7 @@
           "record": "7-4",
           "streak": "W3",
           "pf": 1448.0,
-          "max_pf": 1797.28,
+          "max_pf": null,
           "pa": 1371.28,
           "all_play": "72-49",
           "all_play_pct": 59.5,
@@ -14730,7 +14778,7 @@
           "record": "5-6",
           "streak": "L2",
           "pf": 1512.6,
-          "max_pf": 1725.18,
+          "max_pf": null,
           "pa": 1428.36,
           "all_play": "76-45",
           "all_play_pct": 62.81,
@@ -14748,7 +14796,7 @@
           "record": "5-6",
           "streak": "L1",
           "pf": 1334.66,
-          "max_pf": 1552.54,
+          "max_pf": null,
           "pa": 1440.54,
           "all_play": "57-64",
           "all_play_pct": 47.11,
@@ -14766,7 +14814,7 @@
           "record": "4-7",
           "streak": "L5",
           "pf": 1143.42,
-          "max_pf": 1376.88,
+          "max_pf": null,
           "pa": 1330.52,
           "all_play": "29-92",
           "all_play_pct": 23.97,
@@ -14784,7 +14832,7 @@
           "record": "3-8",
           "streak": "W2",
           "pf": 1218.3,
-          "max_pf": 1604.12,
+          "max_pf": null,
           "pa": 1437.08,
           "all_play": "33-88",
           "all_play_pct": 27.27,
@@ -14802,7 +14850,7 @@
           "record": "3-8",
           "streak": "W1",
           "pf": 1099.38,
-          "max_pf": 1269.34,
+          "max_pf": null,
           "pa": 1437.56,
           "all_play": "28-93",
           "all_play_pct": 23.14,
@@ -14820,7 +14868,7 @@
           "record": "2-9",
           "streak": "L3",
           "pf": 1119.0,
-          "max_pf": 1412.3,
+          "max_pf": null,
           "pa": 1415.78,
           "all_play": "24-97",
           "all_play_pct": 19.83,
@@ -14915,6 +14963,1257 @@
           "streak": "L1",
           "pf": 1334.66,
           "status": "On the Bubble (2 GB)",
+          "in_playoffs": false
+        }
+      ]
+    },
+    {
+      "week": 12,
+      "dispatch_date": "Dec 01, 2026",
+      "theme": {
+        "id": "post-thanksgiving-recovery",
+        "motif": "pulse",
+        "holiday": "Post-Thanksgiving Recovery",
+        "edition": "Post-Thanksgiving Recovery",
+        "accent": "#D9822B",
+        "accent_soft": "rgba(217, 130, 43, 0.16)",
+        "tagline": "IV drips, cold leftovers, and brutal wake-up calls \u2014 the Tier 1 ward shakes off the tryptophan with two weeks left before playoffs."
+      },
+      "headline": "Tier 1 Trauma: Post-Thanksgiving Recovery",
+      "deck": "Underdog vikings torched Justin the Nix of time for 234.46 points while BTFU flatlined at 53.94, and Glock Purdy & Mac-10 robbed CeeDee's Nutz by 21.10 in Tier 1 Dynasty.",
+      "chat_blurb": "\ud83d\udea8 TIER 1 TRAUMA \u2014 WEEK 12: POST-THANKSGIVING RECOVERY \ud83d\udea8\n\ud83d\udd25 Post-Feast IV Surge: Underdog vikings (234.46 pts)\n\ud83d\udc80 Tryptophan Coma: BTFU (53.94 pts)\n\ud83d\udd2a Leftovers Survival: Glock Purdy & Mac-10 over CeeDee's Nutz by 21.10\n\ud83e\ude91 Forgot to Reheat: Glock Purdy & Mac-10 benched PIT D/ST (29.0)\n\ud83d\udcca Full triage, fraud watch & next week's slate: https://blakehenderson45-svg.github.io/tier1-trauma/?week=12",
+      "ward_headline": "Malone Wilson Flynn & Co Runs the Ward While Eliquis Hurts Holds the Morgue Key",
+      "ward_paragraphs": [
+        "Out of Week 12 (Post-Thanksgiving Recovery), Malone Wilson Flynn & Co (9-3, W4) and Bijan Mustard (8-4, W1) own the top of the ward. At the cutoff, CeeDee's Nutz (7-5) sits #6 \u2014 just one game ahead of the #7 bubble with 2 regular-season weeks left before Week 15 playoffs.",
+        "Six teams cleared the 129.60 median while BTFU dragged the league floor down to 53.94 and Eliquis Hurts (2-10) anchored 12th place. Weekly MVP fireworks belonged to Jahmyr Gibbs (45.7 pts for Underdog vikings) and Chuba Hubbard (42.0 pts for Bijan Mustard)."
+      ],
+      "fraud_watch": {
+        "fraud": {
+          "team_name": "Malone Wilson Flynn & Co",
+          "record": "9-3",
+          "all_play": "84-48",
+          "luck_delta": 11.36,
+          "roast": "Malone Wilson Flynn & Co (9-3) is riding +11.4% schedule luck over their 84-48 All-Play record. Paper tiger alert."
+        },
+        "victim": {
+          "team_name": "Underdog vikings",
+          "record": "6-6",
+          "all_play": "87-45",
+          "luck_delta": -15.91,
+          "roast": "Underdog vikings (6-6) owns a 87-45 All-Play mark (-15.9% luck) \u2014 the schedule gods chose violence."
+        }
+      },
+      "stats": {
+        "high_score": 234.46,
+        "high_team": "Underdog vikings",
+        "low_score": 53.94,
+        "low_team": "BTFU",
+        "mean": 136.15,
+        "median": 129.6,
+        "closest_margin": 21.1,
+        "closest_winner": "Glock Purdy & Mac-10",
+        "above_mean_delta": 98.31
+      },
+      "top_players": [
+        {
+          "id": "9221",
+          "name": "Jahmyr Gibbs",
+          "pos": "RB",
+          "team": "DET",
+          "points": 45.7,
+          "team_name": "Underdog vikings",
+          "roster_id": 7
+        },
+        {
+          "id": "7594",
+          "name": "Chuba Hubbard",
+          "pos": "RB",
+          "team": "CAR",
+          "points": 42.0,
+          "team_name": "Bijan Mustard",
+          "roster_id": 10
+        },
+        {
+          "id": "7611",
+          "name": "Rhamondre Stevenson",
+          "pos": "RB",
+          "team": "NE",
+          "points": 40.0,
+          "team_name": "Underdog vikings",
+          "roster_id": 7
+        },
+        {
+          "id": "7525",
+          "name": "DeVonta Smith",
+          "pos": "WR",
+          "team": "PHI",
+          "points": 37.5,
+          "team_name": "Dislocated Dreams",
+          "roster_id": 3
+        },
+        {
+          "id": "7588",
+          "name": "Javonte Williams",
+          "pos": "RB",
+          "team": "DAL",
+          "points": 31.8,
+          "team_name": "Glock Purdy & Mac-10",
+          "roster_id": 4
+        },
+        {
+          "id": "6813",
+          "name": "Jonathan Taylor",
+          "pos": "RB",
+          "team": "IND",
+          "points": 31.4,
+          "team_name": "AHHHLLL",
+          "roster_id": 5
+        }
+      ],
+      "awards": [
+        {
+          "key": "high",
+          "title": "Post-Feast IV Surge",
+          "team": "Underdog vikings",
+          "stat": "234.46 pts",
+          "detail": "Lapped the field by +98.31 over the 136.15 league average."
+        },
+        {
+          "key": "low",
+          "title": "Tryptophan Coma",
+          "team": "BTFU",
+          "stat": "53.94 pts",
+          "detail": "Cratered 82.21 pts below the Week 12 mean. Check for a pulse."
+        },
+        {
+          "key": "close",
+          "title": "Leftovers Survival",
+          "team": "Glock Purdy & Mac-10",
+          "stat": "+21.10 pts",
+          "detail": "Robbed CeeDee's Nutz (158.22\u2013137.12)."
+        },
+        {
+          "key": "upset",
+          "title": "Heartburn Ambush",
+          "team": "Underdog vikings",
+          "stat": "#7 over #2",
+          "detail": "Humiliated Justin the Nix of time 234.46\u2013116.76."
+        },
+        {
+          "key": "bench",
+          "title": "Forgot to Reheat",
+          "team": "Glock Purdy & Mac-10",
+          "stat": "29.0 pts",
+          "detail": "Left PIT D/ST (DEF) rotting on the pine."
+        }
+      ],
+      "matchups": [
+        {
+          "matchup_id": 6,
+          "winner": {
+            "roster_id": 7,
+            "team_name": "Underdog vikings",
+            "manager": "Minnesotavikings26",
+            "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
+            "points": 234.46,
+            "record": "6-6",
+            "top_starters": [
+              {
+                "id": "9221",
+                "name": "Jahmyr Gibbs",
+                "pos": "RB",
+                "team": "DET",
+                "points": 45.7
+              },
+              {
+                "id": "7611",
+                "name": "Rhamondre Stevenson",
+                "pos": "RB",
+                "team": "NE",
+                "points": 40.0
+              },
+              {
+                "id": "11557",
+                "name": "Joe Milton",
+                "pos": "QB",
+                "team": "PHI",
+                "points": 30.74
+              },
+              {
+                "id": "11584",
+                "name": "Bucky Irving",
+                "pos": "RB",
+                "team": "TB",
+                "points": 28.7
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "4943",
+                "name": "Sam Darnold",
+                "pos": "QB",
+                "team": "SEA",
+                "points": 15.04
+              },
+              {
+                "id": "4039",
+                "name": "Cooper Kupp",
+                "pos": "WR",
+                "team": "SEA",
+                "points": 11.8
+              }
+            ]
+          },
+          "loser": {
+            "roster_id": 8,
+            "team_name": "Justin the Nix of time",
+            "manager": "JThompson77",
+            "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+            "points": 116.76,
+            "record": "8-4",
+            "top_starters": [
+              {
+                "id": "8138",
+                "name": "James Cook III",
+                "pos": "RB",
+                "team": "BUF",
+                "points": 19.0
+              },
+              {
+                "id": "5844",
+                "name": "T.J. Hockenson",
+                "pos": "TE",
+                "team": "MIN",
+                "points": 18.3
+              },
+              {
+                "id": "3163",
+                "name": "Jared Goff",
+                "pos": "QB",
+                "team": "DET",
+                "points": 15.82
+              },
+              {
+                "id": "6794",
+                "name": "Justin Jefferson",
+                "pos": "WR",
+                "team": "MIN",
+                "points": 11.4
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "8132",
+                "name": "Tyler Allgeier",
+                "pos": "RB",
+                "team": "ARI",
+                "points": 16.1
+              },
+              {
+                "id": "NE",
+                "name": "NE D/ST",
+                "pos": "DEF",
+                "team": "NE",
+                "points": 16.0
+              }
+            ]
+          },
+          "margin": 117.7,
+          "combined": 351.22,
+          "upset_delta": 5,
+          "triage_note": "Call the coroner: Underdog vikings torched Justin the Nix of time by 117.70 pts. Jahmyr Gibbs (45.7) alone looked like a varsity squad scrimmaging a JV bench."
+        },
+        {
+          "matchup_id": 1,
+          "winner": {
+            "roster_id": 6,
+            "team_name": "Hebrew Hammer",
+            "manager": "gamosse2",
+            "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+            "points": 174.88,
+            "record": "8-4",
+            "top_starters": [
+              {
+                "id": "6790",
+                "name": "D'Andre Swift",
+                "pos": "RB",
+                "team": "CHI",
+                "points": 25.7
+              },
+              {
+                "id": "12522",
+                "name": "Cam Ward",
+                "pos": "QB",
+                "team": "TEN",
+                "points": 24.42
+              },
+              {
+                "id": "9228",
+                "name": "Bryce Young",
+                "pos": "QB",
+                "team": "CAR",
+                "points": 20.16
+              },
+              {
+                "id": "7547",
+                "name": "Amon-Ra St. Brown",
+                "pos": "WR",
+                "team": "DET",
+                "points": 18.1
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "11625",
+                "name": "Adonai Mitchell",
+                "pos": "WR",
+                "team": "NYJ",
+                "points": 14.0
+              },
+              {
+                "id": "9502",
+                "name": "Tank Dell",
+                "pos": "WR",
+                "team": "HOU",
+                "points": 8.4
+              }
+            ]
+          },
+          "loser": {
+            "roster_id": 12,
+            "team_name": "Eliquis Hurts",
+            "manager": "aaalexia",
+            "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
+            "points": 125.8,
+            "record": "2-10",
+            "top_starters": [
+              {
+                "id": "11560",
+                "name": "Caleb Williams",
+                "pos": "QB",
+                "team": "CHI",
+                "points": 25.3
+              },
+              {
+                "id": "11646",
+                "name": "Jalen Coker",
+                "pos": "WR",
+                "team": "CAR",
+                "points": 25.2
+              },
+              {
+                "id": "10219",
+                "name": "Chris Rodriguez Jr.",
+                "pos": "RB",
+                "team": "JAX",
+                "points": 21.8
+              },
+              {
+                "id": "7569",
+                "name": "Nico Collins",
+                "pos": "WR",
+                "team": "HOU",
+                "points": 13.2
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "13285",
+                "name": "Malachi Fields",
+                "pos": "WR",
+                "team": "NYG",
+                "points": 22.0
+              },
+              {
+                "id": "CAR",
+                "name": "CAR D/ST",
+                "pos": "DEF",
+                "team": "CAR",
+                "points": 13.0
+              }
+            ]
+          },
+          "margin": 49.08,
+          "combined": 300.68,
+          "upset_delta": -7,
+          "triage_note": "Clinical beatdown: Hebrew Hammer carved past Eliquis Hurts by 49.08 pts behind D'Andre Swift (25.7)."
+        },
+        {
+          "matchup_id": 2,
+          "winner": {
+            "roster_id": 10,
+            "team_name": "Bijan Mustard",
+            "manager": "JonnyRockets3",
+            "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
+            "points": 166.28,
+            "record": "8-4",
+            "top_starters": [
+              {
+                "id": "7594",
+                "name": "Chuba Hubbard",
+                "pos": "RB",
+                "team": "CAR",
+                "points": 42.0
+              },
+              {
+                "id": "9509",
+                "name": "Bijan Robinson",
+                "pos": "RB",
+                "team": "ATL",
+                "points": 25.3
+              },
+              {
+                "id": "11620",
+                "name": "Rome Odunze",
+                "pos": "WR",
+                "team": "CHI",
+                "points": 23.7
+              },
+              {
+                "id": "13337",
+                "name": "Emmett Johnson",
+                "pos": "RB",
+                "team": "KC",
+                "points": 17.6
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "9482",
+                "name": "Michael Mayer",
+                "pos": "TE",
+                "team": "LV",
+                "points": 18.3
+              },
+              {
+                "id": "5846",
+                "name": "DK Metcalf",
+                "pos": "WR",
+                "team": "PIT",
+                "points": 11.1
+              }
+            ]
+          },
+          "loser": {
+            "roster_id": 3,
+            "team_name": "Dislocated Dreams",
+            "manager": "jwilhelm",
+            "avatar": "https://sleepercdn.com/uploads/25512fbe00a7eef62811dbfec9e2ba65.jpg",
+            "points": 127.92,
+            "record": "3-9",
+            "top_starters": [
+              {
+                "id": "7525",
+                "name": "DeVonta Smith",
+                "pos": "WR",
+                "team": "PHI",
+                "points": 37.5
+              },
+              {
+                "id": "12507",
+                "name": "Omarion Hampton",
+                "pos": "RB",
+                "team": "LAC",
+                "points": 18.9
+              },
+              {
+                "id": "9229",
+                "name": "Anthony Richardson Sr.",
+                "pos": "QB",
+                "team": "IND",
+                "points": 16.92
+              },
+              {
+                "id": "12514",
+                "name": "Emeka Egbuka",
+                "pos": "WR",
+                "team": "TB",
+                "points": 16.9
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "11292",
+                "name": "Tommy DeVito",
+                "pos": "QB",
+                "team": "NE",
+                "points": 14.72
+              },
+              {
+                "id": "13269",
+                "name": "Fernando Mendoza",
+                "pos": "QB",
+                "team": "LV",
+                "points": 11.96
+              }
+            ]
+          },
+          "margin": 38.36,
+          "combined": 294.2,
+          "upset_delta": -8,
+          "triage_note": "Chuba Hubbard (42.0) paced Bijan Mustard past Dislocated Dreams by 38.36 pts, completely wasting DeVonta Smith (37.5) for Dislocated Dreams."
+        },
+        {
+          "matchup_id": 4,
+          "winner": {
+            "roster_id": 4,
+            "team_name": "Glock Purdy & Mac-10",
+            "manager": "coop4157",
+            "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
+            "points": 158.22,
+            "record": "8-4",
+            "top_starters": [
+              {
+                "id": "7588",
+                "name": "Javonte Williams",
+                "pos": "RB",
+                "team": "DAL",
+                "points": 31.8
+              },
+              {
+                "id": "13279",
+                "name": "Carnell Tate",
+                "pos": "WR",
+                "team": "TEN",
+                "points": 18.1
+              },
+              {
+                "id": "7527",
+                "name": "Mac Jones",
+                "pos": "QB",
+                "team": "SF",
+                "points": 16.8
+              },
+              {
+                "id": "7523",
+                "name": "Trevor Lawrence",
+                "pos": "QB",
+                "team": "JAX",
+                "points": 16.42
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "PIT",
+                "name": "PIT D/ST",
+                "pos": "DEF",
+                "team": "PIT",
+                "points": 29.0
+              },
+              {
+                "id": "8172",
+                "name": "Greg Dulcich",
+                "pos": "TE",
+                "team": "MIA",
+                "points": 17.8
+              }
+            ]
+          },
+          "loser": {
+            "roster_id": 11,
+            "team_name": "CeeDee's Nutz",
+            "manager": "FockerRN",
+            "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+            "points": 137.12,
+            "record": "7-5",
+            "top_starters": [
+              {
+                "id": "11586",
+                "name": "Blake Corum",
+                "pos": "RB",
+                "team": "LAR",
+                "points": 27.5
+              },
+              {
+                "id": "6770",
+                "name": "Joe Burrow",
+                "pos": "QB",
+                "team": "CIN",
+                "points": 19.14
+              },
+              {
+                "id": "6786",
+                "name": "CeeDee Lamb",
+                "pos": "WR",
+                "team": "DAL",
+                "points": 16.9
+              },
+              {
+                "id": "4217",
+                "name": "George Kittle",
+                "pos": "TE",
+                "team": "SF",
+                "points": 13.5
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "7812",
+                "name": "Simi Fehoko",
+                "pos": "WR",
+                "team": "ARI",
+                "points": 6.9
+              },
+              {
+                "id": "11559",
+                "name": "Michael Penix Jr.",
+                "pos": "QB",
+                "team": "ATL",
+                "points": 6.7
+              }
+            ]
+          },
+          "margin": 21.1,
+          "combined": 295.34,
+          "upset_delta": 2,
+          "triage_note": "Javonte Williams (31.8) paced Glock Purdy & Mac-10 past CeeDee's Nutz by 21.10 pts, completely wasting Blake Corum (27.5) for CeeDee's Nutz."
+        },
+        {
+          "matchup_id": 3,
+          "winner": {
+            "roster_id": 5,
+            "team_name": "AHHHLLL",
+            "manager": "AHHHLLL",
+            "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204",
+            "points": 131.28,
+            "record": "6-6",
+            "top_starters": [
+              {
+                "id": "6813",
+                "name": "Jonathan Taylor",
+                "pos": "RB",
+                "team": "IND",
+                "points": 31.4
+              },
+              {
+                "id": "9758",
+                "name": "C.J. Stroud",
+                "pos": "QB",
+                "team": "HOU",
+                "points": 24.54
+              },
+              {
+                "id": "12534",
+                "name": "Kyle Monangai",
+                "pos": "RB",
+                "team": "CHI",
+                "points": 15.4
+              },
+              {
+                "id": "12495",
+                "name": "Ollie Gordon II",
+                "pos": "RB",
+                "team": "MIA",
+                "points": 14.8
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "WAS",
+                "name": "WAS D/ST",
+                "pos": "DEF",
+                "team": "WAS",
+                "points": 20.0
+              },
+              {
+                "id": "11628",
+                "name": "Marvin Harrison Jr.",
+                "pos": "WR",
+                "team": "HOU",
+                "points": 14.3
+              }
+            ]
+          },
+          "loser": {
+            "roster_id": 1,
+            "team_name": "BTFU",
+            "manager": "EDRN45",
+            "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
+            "points": 53.94,
+            "record": "3-9",
+            "top_starters": [
+              {
+                "id": "8130",
+                "name": "Trey McBride",
+                "pos": "TE",
+                "team": "ARI",
+                "points": 18.7
+              },
+              {
+                "id": "8112",
+                "name": "Drake London",
+                "pos": "WR",
+                "team": "ATL",
+                "points": 13.8
+              },
+              {
+                "id": "4663",
+                "name": "Austin Ekeler",
+                "pos": "RB",
+                "team": "WAS",
+                "points": 4.9
+              },
+              {
+                "id": "11635",
+                "name": "Ladd McConkey",
+                "pos": "WR",
+                "team": "LAC",
+                "points": 4.8
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "4177",
+                "name": "Mack Hollins",
+                "pos": "WR",
+                "team": "NE",
+                "points": 10.7
+              },
+              {
+                "id": "12509",
+                "name": "Tre' Harris",
+                "pos": "WR",
+                "team": "LAC",
+                "points": 8.7
+              }
+            ]
+          },
+          "margin": 77.34,
+          "combined": 185.22,
+          "upset_delta": -2,
+          "triage_note": "Call the coroner: AHHHLLL torched BTFU by 77.34 pts. Jonathan Taylor (31.4) alone looked like a varsity squad scrimmaging a JV bench."
+        },
+        {
+          "matchup_id": 5,
+          "winner": {
+            "roster_id": 2,
+            "team_name": "Malone Wilson Flynn & Co",
+            "manager": "tlaud52",
+            "avatar": "",
+            "points": 127.26,
+            "record": "9-3",
+            "top_starters": [
+              {
+                "id": "3294",
+                "name": "Dak Prescott",
+                "pos": "QB",
+                "team": "DAL",
+                "points": 25.54
+              },
+              {
+                "id": "9488",
+                "name": "Jaxon Smith-Njigba",
+                "pos": "WR",
+                "team": "SEA",
+                "points": 23.3
+              },
+              {
+                "id": "4892",
+                "name": "Baker Mayfield",
+                "pos": "QB",
+                "team": "TB",
+                "points": 14.92
+              },
+              {
+                "id": "5967",
+                "name": "Tony Pollard",
+                "pos": "RB",
+                "team": "TEN",
+                "points": 11.7
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "SF",
+                "name": "SF D/ST",
+                "pos": "DEF",
+                "team": "SF",
+                "points": 15.0
+              },
+              {
+                "id": "12533",
+                "name": "Jacory Croskey-Merritt",
+                "pos": "RB",
+                "team": "WAS",
+                "points": 14.7
+              }
+            ]
+          },
+          "loser": {
+            "roster_id": 9,
+            "team_name": "Maye's Way",
+            "manager": "RealSlimBrady9",
+            "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
+            "points": 79.82,
+            "record": "4-8",
+            "top_starters": [
+              {
+                "id": "4017",
+                "name": "Deshaun Watson",
+                "pos": "QB",
+                "team": "CLE",
+                "points": 17.4
+              },
+              {
+                "id": "4034",
+                "name": "Christian McCaffrey",
+                "pos": "RB",
+                "team": "SF",
+                "points": 16.6
+              },
+              {
+                "id": "11565",
+                "name": "J.J. McCarthy",
+                "pos": "QB",
+                "team": "NYG",
+                "points": 12.62
+              },
+              {
+                "id": "BAL",
+                "name": "BAL D/ST",
+                "pos": "DEF",
+                "team": "BAL",
+                "points": 10.0
+              }
+            ],
+            "top_bench": [
+              {
+                "id": "11630",
+                "name": "Roman Wilson",
+                "pos": "WR",
+                "team": "PIT",
+                "points": 4.2
+              },
+              {
+                "id": "CHI",
+                "name": "CHI D/ST",
+                "pos": "DEF",
+                "team": "CHI",
+                "points": 3.0
+              }
+            ]
+          },
+          "margin": 47.44,
+          "combined": 207.08,
+          "upset_delta": -8,
+          "triage_note": "Fraud-watch victory: Malone Wilson Flynn & Co limped to 127.26 and got bailed out by Maye's Way's 79.82 no-show."
+        }
+      ],
+      "scoring_bars": [
+        {
+          "roster_id": 7,
+          "team_name": "Underdog vikings",
+          "manager": "Minnesotavikings26",
+          "points": 234.46,
+          "won": true,
+          "opponent": "Justin the Nix of time",
+          "margin": 117.7
+        },
+        {
+          "roster_id": 6,
+          "team_name": "Hebrew Hammer",
+          "manager": "gamosse2",
+          "points": 174.88,
+          "won": true,
+          "opponent": "Eliquis Hurts",
+          "margin": 49.08
+        },
+        {
+          "roster_id": 10,
+          "team_name": "Bijan Mustard",
+          "manager": "JonnyRockets3",
+          "points": 166.28,
+          "won": true,
+          "opponent": "Dislocated Dreams",
+          "margin": 38.36
+        },
+        {
+          "roster_id": 4,
+          "team_name": "Glock Purdy & Mac-10",
+          "manager": "coop4157",
+          "points": 158.22,
+          "won": true,
+          "opponent": "CeeDee's Nutz",
+          "margin": 21.1
+        },
+        {
+          "roster_id": 11,
+          "team_name": "CeeDee's Nutz",
+          "manager": "FockerRN",
+          "points": 137.12,
+          "won": false,
+          "opponent": "Glock Purdy & Mac-10",
+          "margin": -21.1
+        },
+        {
+          "roster_id": 5,
+          "team_name": "AHHHLLL",
+          "manager": "AHHHLLL",
+          "points": 131.28,
+          "won": true,
+          "opponent": "BTFU",
+          "margin": 77.34
+        },
+        {
+          "roster_id": 3,
+          "team_name": "Dislocated Dreams",
+          "manager": "jwilhelm",
+          "points": 127.92,
+          "won": false,
+          "opponent": "Bijan Mustard",
+          "margin": -38.36
+        },
+        {
+          "roster_id": 2,
+          "team_name": "Malone Wilson Flynn & Co",
+          "manager": "tlaud52",
+          "points": 127.26,
+          "won": true,
+          "opponent": "Maye's Way",
+          "margin": 47.44
+        },
+        {
+          "roster_id": 12,
+          "team_name": "Eliquis Hurts",
+          "manager": "aaalexia",
+          "points": 125.8,
+          "won": false,
+          "opponent": "Hebrew Hammer",
+          "margin": -49.08
+        },
+        {
+          "roster_id": 8,
+          "team_name": "Justin the Nix of time",
+          "manager": "JThompson77",
+          "points": 116.76,
+          "won": false,
+          "opponent": "Underdog vikings",
+          "margin": -117.7
+        },
+        {
+          "roster_id": 9,
+          "team_name": "Maye's Way",
+          "manager": "RealSlimBrady9",
+          "points": 79.82,
+          "won": false,
+          "opponent": "Malone Wilson Flynn & Co",
+          "margin": -47.44
+        },
+        {
+          "roster_id": 1,
+          "team_name": "BTFU",
+          "manager": "EDRN45",
+          "points": 53.94,
+          "won": false,
+          "opponent": "AHHHLLL",
+          "margin": -77.34
+        }
+      ],
+      "standings": [
+        {
+          "roster_id": 2,
+          "team_name": "Malone Wilson Flynn & Co",
+          "manager": "tlaud52",
+          "avatar": "",
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "record": "9-3",
+          "streak": "W4",
+          "pf": 1768.22,
+          "max_pf": 2062.98,
+          "pa": 1310.28,
+          "all_play": "84-48",
+          "all_play_pct": 63.64,
+          "luck_delta": 11.36,
+          "rank": 1
+        },
+        {
+          "roster_id": 10,
+          "team_name": "Bijan Mustard",
+          "manager": "JonnyRockets3",
+          "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "record": "8-4",
+          "streak": "W1",
+          "pf": 1714.2,
+          "max_pf": 2020.78,
+          "pa": 1570.02,
+          "all_play": "92-40",
+          "all_play_pct": 69.7,
+          "luck_delta": -3.03,
+          "rank": 2
+        },
+        {
+          "roster_id": 8,
+          "team_name": "Justin the Nix of time",
+          "manager": "JThompson77",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "record": "8-4",
+          "streak": "L1",
+          "pf": 1682.12,
+          "max_pf": 2042.99,
+          "pa": 1456.68,
+          "all_play": "88-44",
+          "all_play_pct": 66.67,
+          "luck_delta": 0.0,
+          "rank": 3
+        },
+        {
+          "roster_id": 6,
+          "team_name": "Hebrew Hammer",
+          "manager": "gamosse2",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "record": "8-4",
+          "streak": "W1",
+          "pf": 1631.46,
+          "max_pf": 1875.34,
+          "pa": 1530.62,
+          "all_play": "81-51",
+          "all_play_pct": 61.36,
+          "luck_delta": 5.31,
+          "rank": 4
+        },
+        {
+          "roster_id": 4,
+          "team_name": "Glock Purdy & Mac-10",
+          "manager": "coop4157",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
+          "wins": 8,
+          "losses": 4,
+          "ties": 0,
+          "record": "8-4",
+          "streak": "W4",
+          "pf": 1606.22,
+          "max_pf": 1989.6,
+          "pa": 1508.4,
+          "all_play": "80-52",
+          "all_play_pct": 60.61,
+          "luck_delta": 6.06,
+          "rank": 5
+        },
+        {
+          "roster_id": 11,
+          "team_name": "CeeDee's Nutz",
+          "manager": "FockerRN",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "record": "7-5",
+          "streak": "L1",
+          "pf": 1671.34,
+          "max_pf": 1870.26,
+          "pa": 1617.9,
+          "all_play": "94-38",
+          "all_play_pct": 71.21,
+          "luck_delta": -12.88,
+          "rank": 6
+        },
+        {
+          "roster_id": 7,
+          "team_name": "Underdog vikings",
+          "manager": "Minnesotavikings26",
+          "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "record": "6-6",
+          "streak": "W1",
+          "pf": 1747.06,
+          "max_pf": 1976.66,
+          "pa": 1545.12,
+          "all_play": "87-45",
+          "all_play_pct": 65.91,
+          "luck_delta": -15.91,
+          "rank": 7
+        },
+        {
+          "roster_id": 5,
+          "team_name": "AHHHLLL",
+          "manager": "AHHHLLL",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204",
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "record": "6-6",
+          "streak": "W1",
+          "pf": 1465.94,
+          "max_pf": 1717.42,
+          "pa": 1494.48,
+          "all_play": "63-69",
+          "all_play_pct": 47.73,
+          "luck_delta": 2.27,
+          "rank": 8
+        },
+        {
+          "roster_id": 9,
+          "team_name": "Maye's Way",
+          "manager": "RealSlimBrady9",
+          "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
+          "wins": 4,
+          "losses": 8,
+          "ties": 0,
+          "record": "4-8",
+          "streak": "L6",
+          "pf": 1223.24,
+          "max_pf": 1460.9,
+          "pa": 1457.78,
+          "all_play": "30-102",
+          "all_play_pct": 22.73,
+          "luck_delta": 10.6,
+          "rank": 9
+        },
+        {
+          "roster_id": 1,
+          "team_name": "BTFU",
+          "manager": "EDRN45",
+          "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "record": "3-9",
+          "streak": "L1",
+          "pf": 1272.24,
+          "max_pf": 1679.86,
+          "pa": 1568.36,
+          "all_play": "33-99",
+          "all_play_pct": 25.0,
+          "luck_delta": 0.0,
+          "rank": 10
+        },
+        {
+          "roster_id": 3,
+          "team_name": "Dislocated Dreams",
+          "manager": "jwilhelm",
+          "avatar": "https://sleepercdn.com/uploads/25512fbe00a7eef62811dbfec9e2ba65.jpg",
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "record": "3-9",
+          "streak": "L1",
+          "pf": 1227.3,
+          "max_pf": 1407.68,
+          "pa": 1603.84,
+          "all_play": "33-99",
+          "all_play_pct": 25.0,
+          "luck_delta": 0.0,
+          "rank": 11
+        },
+        {
+          "roster_id": 12,
+          "team_name": "Eliquis Hurts",
+          "manager": "aaalexia",
+          "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
+          "wins": 2,
+          "losses": 10,
+          "ties": 0,
+          "record": "2-10",
+          "streak": "L4",
+          "pf": 1244.8,
+          "max_pf": 1572.9,
+          "pa": 1590.66,
+          "all_play": "27-105",
+          "all_play_pct": 20.45,
+          "luck_delta": -3.78,
+          "rank": 12
+        }
+      ],
+      "playoff_picture": [
+        {
+          "seed": 1,
+          "roster_id": 2,
+          "team_name": "Malone Wilson Flynn & Co",
+          "manager": "tlaud52",
+          "record": "9-3",
+          "streak": "W4",
+          "pf": 1768.22,
+          "status": "First-Round Bye",
+          "in_playoffs": true
+        },
+        {
+          "seed": 2,
+          "roster_id": 10,
+          "team_name": "Bijan Mustard",
+          "manager": "JonnyRockets3",
+          "record": "8-4",
+          "streak": "W1",
+          "pf": 1714.2,
+          "status": "First-Round Bye",
+          "in_playoffs": true
+        },
+        {
+          "seed": 3,
+          "roster_id": 8,
+          "team_name": "Justin the Nix of time",
+          "manager": "JThompson77",
+          "record": "8-4",
+          "streak": "L1",
+          "pf": 1682.12,
+          "status": "Playoff Field",
+          "in_playoffs": true
+        },
+        {
+          "seed": 4,
+          "roster_id": 6,
+          "team_name": "Hebrew Hammer",
+          "manager": "gamosse2",
+          "record": "8-4",
+          "streak": "W1",
+          "pf": 1631.46,
+          "status": "Playoff Field",
+          "in_playoffs": true
+        },
+        {
+          "seed": 5,
+          "roster_id": 4,
+          "team_name": "Glock Purdy & Mac-10",
+          "manager": "coop4157",
+          "record": "8-4",
+          "streak": "W4",
+          "pf": 1606.22,
+          "status": "Playoff Field",
+          "in_playoffs": true
+        },
+        {
+          "seed": 6,
+          "roster_id": 11,
+          "team_name": "CeeDee's Nutz",
+          "manager": "FockerRN",
+          "record": "7-5",
+          "streak": "L1",
+          "pf": 1671.34,
+          "status": "Last Team In",
+          "in_playoffs": true
+        },
+        {
+          "seed": 7,
+          "roster_id": 7,
+          "team_name": "Underdog vikings",
+          "manager": "Minnesotavikings26",
+          "record": "6-6",
+          "streak": "W1",
+          "pf": 1747.06,
+          "status": "First Team Out (Bubble)",
+          "in_playoffs": false
+        },
+        {
+          "seed": 8,
+          "roster_id": 5,
+          "team_name": "AHHHLLL",
+          "manager": "AHHHLLL",
+          "record": "6-6",
+          "streak": "W1",
+          "pf": 1465.94,
+          "status": "On the Bubble (1 GB)",
           "in_playoffs": false
         }
       ]

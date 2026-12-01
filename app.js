@@ -202,7 +202,16 @@
     const grid = document.getElementById("matchups-grid");
     grid.innerHTML = weekObj.matchups
       .map(
-        (m, idx) => `
+        (m, idx) => {
+          const wMvp = m.winner.top_starters && m.winner.top_starters[0];
+          const lMvp = m.loser.top_starters && m.loser.top_starters[0];
+          const mvpsHtml = (wMvp || lMvp)
+            ? `<div class="matchup-mvps">
+                ${wMvp ? `<span>Top: <strong>${escapeHtml(wMvp.name)}</strong> ${fmt(wMvp.points, 1)}</span>` : ""}
+                ${lMvp ? `<span>vs <strong>${escapeHtml(lMvp.name)}</strong> ${fmt(lMvp.points, 1)}</span>` : ""}
+              </div>`
+            : "";
+          return `
         <article class="matchup-card" data-matchup-idx="${idx}" tabindex="0" role="button" aria-expanded="false">
           <div class="matchup-row winner">
             <div class="matchup-team-info">
@@ -218,6 +227,7 @@
             </div>
             <span class="matchup-score">${fmt(m.loser.points)}</span>
           </div>
+          ${mvpsHtml}
           <p class="matchup-note">${escapeHtml(m.triage_note)}</p>
           <div class="matchup-expand-hint">
             <span>Margin: +${fmt(m.margin)} · Combined: ${fmt(m.combined)}</span>
@@ -234,7 +244,8 @@
             </div>
           </div>
         </article>
-      `
+      `;
+        }
       )
       .join("");
 
@@ -337,6 +348,32 @@
 
   function renderPlayoffsAndDraft(weekObj) {
     const playoffCut = state.data.league.playoff_teams || 6;
+    const pp = weekObj.playoff_picture || [];
+    const summaryEl = document.getElementById("playoff-summary");
+    if (summaryEl && pp.length >= playoffCut + 1) {
+      const s1 = pp[0];
+      const s2 = pp[1];
+      const lastIn = pp[playoffCut - 1];
+      const firstOut = pp[playoffCut];
+      summaryEl.innerHTML = `
+        <div class="playoff-pill">
+          <div class="playoff-pill-label">Top Seeds (Byes)</div>
+          <div class="playoff-pill-team">#1 ${escapeHtml(s1.team_name)} · #2 ${escapeHtml(s2.team_name)}</div>
+          <div class="playoff-pill-meta">${escapeHtml(s1.record)} &amp; ${escapeHtml(s2.record)}</div>
+        </div>
+        <div class="playoff-pill">
+          <div class="playoff-pill-label">Last Team In (#${playoffCut})</div>
+          <div class="playoff-pill-team">${escapeHtml(lastIn.team_name)}</div>
+          <div class="playoff-pill-meta">${escapeHtml(lastIn.record)} · ${fmt(lastIn.pf)} PF</div>
+        </div>
+        <div class="playoff-pill bubble">
+          <div class="playoff-pill-label">First Team Out (#${playoffCut + 1})</div>
+          <div class="playoff-pill-team">${escapeHtml(firstOut.team_name)}</div>
+          <div class="playoff-pill-meta">${escapeHtml(firstOut.record)} · ${fmt(firstOut.pf)} PF</div>
+        </div>
+      `;
+    }
+
     const pBody = document.getElementById("playoff-body");
     pBody.innerHTML = weekObj.playoff_picture
       .map((p) => {
@@ -628,8 +665,6 @@
       document.getElementById("league-subtitle").textContent =
         `${state.data.league.name} · ${state.data.league.season}`;
       document.getElementById("footer-league-name").textContent = state.data.league.name;
-      document.getElementById("sleeper-link").href = state.data.league.sleeper_url;
-      document.getElementById("ffwrapped-link").href = state.data.league.ffwrapped_url;
 
       const updatedDate = new Date(state.data.generated_at);
       document.getElementById("last-updated-label").textContent =
