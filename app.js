@@ -656,6 +656,54 @@
     });
   }
 
+  function renderClinchingScenarios() {
+    const section = document.getElementById("clinching");
+    const cs = state.data.clinching_scenarios;
+    if (!section || !cs || !cs.scenarios || !cs.scenarios.length) {
+      if (section) section.style.display = "none";
+      return;
+    }
+
+    document.getElementById("clinching-heading").textContent = cs.headline;
+    document.getElementById("clinching-sub").textContent =
+      `Exact Week ${cs.week} First-Round Bye clinching paths for all ${cs.scenarios.length} playoff teams (tiebreaker: Total PF).`;
+    document.getElementById("clinch-banner").textContent = cs.banner;
+
+    const grid = document.getElementById("clinch-grid");
+    grid.innerHTML = cs.scenarios
+      .map((s) => {
+        const pathsHtml = s.paths
+          .map(
+            (p, idx) => `
+            <div class="clinch-path">
+              <span>${escapeHtml(p)}</span>
+              ${idx < s.paths.length - 1 ? '<span class="clinch-or">OR</span>' : ""}
+            </div>
+          `
+          )
+          .join("");
+
+        return `
+          <article class="clinch-card">
+            <div class="clinch-head">
+              <div class="clinch-team-wrap">
+                ${avatarHtml(s.team_name, s.avatar)}
+                <div style="min-width:0">
+                  <div class="clinch-team-name"><span class="clinch-seed">#${s.seed}</span> ${escapeHtml(s.team_name)}</div>
+                  <div class="clinch-meta">${escapeHtml(s.record)} (${escapeHtml(s.streak)}) · ${fmt(s.pf)} PF · W${cs.week} vs ${escapeHtml(s.opponent)}</div>
+                </div>
+              </div>
+              <span class="clinch-tier ${escapeHtml(s.tier_cls)}">${escapeHtml(s.tier)}</span>
+            </div>
+            <div class="clinch-goal">${escapeHtml(s.goal)}</div>
+            <div class="clinch-paths">${pathsHtml}</div>
+            <p class="clinch-take">${escapeHtml(s.take)}</p>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   async function init() {
     try {
       const resp = await fetch("data/league-data.json", { cache: "no-store" });
@@ -677,6 +725,7 @@
 
       bindEvents();
       renderCurrentWeek();
+      renderClinchingScenarios();
       renderUpcomingPreview();
       renderTeamPulse();
       startCountdown(state.data.next_dispatch_at);

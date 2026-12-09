@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:53:45.644860Z",
+  "generated_at": "2026-12-09T03:37:02.527020Z",
   "next_dispatch_at": "2026-12-15T14:30:00Z",
   "league": {
     "id": "1398719645564796928",
@@ -190,6 +190,136 @@
           "streak": "W1",
           "avg": 105.84
         }
+      }
+    ]
+  },
+  "clinching_scenarios": {
+    "week": 14,
+    "field_locked": true,
+    "headline": "Week 14 Playoff & Bye Clinching Scenarios",
+    "banner": "All 6 playoff spots are locked heading into Week 14 \u2014 and all 6 contenders are still mathematically alive for a First-Round Bye (Seeds 1 & 2). Pour one out for #7 Underdog vikings (6-7), eliminated despite ranking #2 in total PF (1,864.84).",
+    "scenarios": [
+      {
+        "seed": 1,
+        "roster_id": 2,
+        "team_name": "Malone Wilson Flynn & Co",
+        "manager": "tlaud52",
+        "avatar": "",
+        "record": "10-3",
+        "streak": "W5",
+        "pf": 1899.9,
+        "opponent": "Glock Purdy & Mac-10",
+        "opponent_record": "8-5",
+        "tier": "Virtual Lock",
+        "tier_cls": "lock",
+        "goal": "Clinches First-Round Bye with:",
+        "paths": [
+          "Win vs Glock Purdy & Mac-10",
+          "Justin the Nix of time loss",
+          "Hebrew Hammer loss",
+          "Stay ahead of Hebrew Hammer in total PF (lead: 128.34)",
+          "Stay ahead of Justin the Nix of time in total PF (lead: 56.08)"
+        ],
+        "take": "Clinched playoffs and practically glued to a bye \u2014 would need a loss AND wins by both Justin the Nix of time and Hebrew Hammer plus massive PF swings to fall out of the Top 2."
+      },
+      {
+        "seed": 2,
+        "roster_id": 8,
+        "team_name": "Justin the Nix of time",
+        "manager": "JThompson77",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+        "record": "9-4",
+        "streak": "W1",
+        "pf": 1843.82,
+        "opponent": "Dislocated Dreams",
+        "opponent_record": "3-10",
+        "tier": "Controls Destiny",
+        "tier_cls": "control",
+        "goal": "Clinches First-Round Bye with:",
+        "paths": [
+          "Win vs Dislocated Dreams + Hebrew Hammer loss",
+          "Win + Stay ahead of Hebrew Hammer in total PF (lead: 72.26)",
+          "Win + Malone Wilson Flynn & Co loss + Outscore Malone Wilson Flynn & Co by 56.09+ in Week 14"
+        ],
+        "take": "Simple assignment: beat Dislocated Dreams and protect a 72.26-point PF cushion over Hebrew Hammer to lock in the #2 bye \u2014 or steal #1 if Malone Wilson Flynn & Co stumbles."
+      },
+      {
+        "seed": 3,
+        "roster_id": 6,
+        "team_name": "Hebrew Hammer",
+        "manager": "gamosse2",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+        "record": "9-4",
+        "streak": "W2",
+        "pf": 1771.56,
+        "opponent": "Maye's Way",
+        "opponent_record": "4-9",
+        "tier": "Needs Help",
+        "tier_cls": "help",
+        "goal": "Clinches First-Round Bye with:",
+        "paths": [
+          "Win vs Maye's Way + Justin the Nix of time loss",
+          "Win + Outscore Justin the Nix of time by 72.27+ in Week 14",
+          "Win + Malone Wilson Flynn & Co loss + Outscore Malone Wilson Flynn & Co by 128.35+ in Week 14"
+        ],
+        "take": "Handle business against Maye's Way and root hard for a Justin the Nix of time slip-up \u2014 otherwise it takes a 72.27-point explosion to jump into the bye."
+      },
+      {
+        "seed": 4,
+        "roster_id": 10,
+        "team_name": "Bijan Mustard",
+        "manager": "JonnyRockets3",
+        "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
+        "record": "8-5",
+        "streak": "L1",
+        "pf": 1838.96,
+        "opponent": "CeeDee's Nutz",
+        "opponent_record": "8-5",
+        "tier": "Live Chaos Path",
+        "tier_cls": "chaos",
+        "goal": "Clinches First-Round Bye with:",
+        "paths": [
+          "Win vs CeeDee's Nutz + Justin the Nix of time loss + Hebrew Hammer loss + Outscore Justin the Nix of time by 4.87+ in Week 14 + Stay ahead of Hebrew Hammer in PF (lead: 67.40) + Stay ahead of Glock Purdy & Mac-10 in PF (lead: 126.66)"
+        ],
+        "take": "Only 4.87 PF behind Justin the Nix of time! Beat CeeDee's Nutz and get losses from both 9-4 squads to crash the bye party."
+      },
+      {
+        "seed": 5,
+        "roster_id": 11,
+        "team_name": "CeeDee's Nutz",
+        "manager": "FockerRN",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+        "record": "8-5",
+        "streak": "W1",
+        "pf": 1789.46,
+        "opponent": "Bijan Mustard",
+        "opponent_record": "8-5",
+        "tier": "Longshot Chaos",
+        "tier_cls": "chaos",
+        "goal": "Clinches First-Round Bye with:",
+        "paths": [
+          "Win vs Bijan Mustard + Justin the Nix of time loss + Hebrew Hammer loss + Outscore Justin the Nix of time by 54.37+ in Week 14 + Stay ahead of Hebrew Hammer in PF (lead: 17.90) + Stay ahead of Glock Purdy & Mac-10 in PF (lead: 77.16)"
+        ],
+        "take": "Needs a win over Bijan Mustard, losses from both Justin the Nix of time and Hebrew Hammer, and a massive 54.37+ point surge over Justin the Nix of time."
+      },
+      {
+        "seed": 6,
+        "roster_id": 4,
+        "team_name": "Glock Purdy & Mac-10",
+        "manager": "coop4157",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
+        "record": "8-5",
+        "streak": "L1",
+        "pf": 1712.3,
+        "opponent": "Malone Wilson Flynn & Co",
+        "opponent_record": "10-3",
+        "tier": "Miracle Parlay",
+        "tier_cls": "miracle",
+        "goal": "Clinches First-Round Bye with:",
+        "paths": [
+          "Win vs Malone Wilson Flynn & Co + Justin the Nix of time loss + Hebrew Hammer loss + Outscore Justin the Nix of time by 131.53+ in Week 14 + Outscore Hebrew Hammer by 59.27+ in Week 14 + Outscore Bijan Mustard by 126.67+ in Week 14 + Outscore CeeDee's Nutz by 77.17+ in Week 14"
+        ],
+        "take": "Mathematically alive on a ventilator: needs a win over Malone Wilson Flynn & Co, double upsets above, and a historic 130+ point Week 14 PF swing."
       }
     ]
   },
@@ -17435,7 +17565,7 @@
           "record": "10-3",
           "streak": "W5",
           "pf": 1899.9,
-          "status": "First-Round Bye",
+          "status": "First-Round Bye (Clinched Playoffs)",
           "in_playoffs": true
         },
         {
@@ -17446,7 +17576,7 @@
           "record": "9-4",
           "streak": "W1",
           "pf": 1843.82,
-          "status": "First-Round Bye",
+          "status": "First-Round Bye (Clinched Playoffs)",
           "in_playoffs": true
         },
         {
@@ -17457,7 +17587,7 @@
           "record": "9-4",
           "streak": "W2",
           "pf": 1771.56,
-          "status": "Playoff Field",
+          "status": "Clinched Playoffs",
           "in_playoffs": true
         },
         {
@@ -17468,7 +17598,7 @@
           "record": "8-5",
           "streak": "L1",
           "pf": 1838.96,
-          "status": "Playoff Field",
+          "status": "Clinched Playoffs",
           "in_playoffs": true
         },
         {
@@ -17479,7 +17609,7 @@
           "record": "8-5",
           "streak": "W1",
           "pf": 1789.46,
-          "status": "Playoff Field",
+          "status": "Clinched Playoffs",
           "in_playoffs": true
         },
         {
@@ -17490,7 +17620,7 @@
           "record": "8-5",
           "streak": "L1",
           "pf": 1712.3,
-          "status": "Last Team In",
+          "status": "Clinched Playoffs (#6)",
           "in_playoffs": true
         },
         {
@@ -17501,7 +17631,7 @@
           "record": "6-7",
           "streak": "L1",
           "pf": 1864.84,
-          "status": "First Team Out (Bubble)",
+          "status": "Eliminated (First Out)",
           "in_playoffs": false
         },
         {
@@ -17512,7 +17642,7 @@
           "record": "6-7",
           "streak": "L1",
           "pf": 1561.76,
-          "status": "On the Bubble (2 GB)",
+          "status": "Eliminated (2 GB)",
           "in_playoffs": false
         }
       ]

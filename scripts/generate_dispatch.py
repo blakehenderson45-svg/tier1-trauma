@@ -639,6 +639,179 @@ def build_upcoming_preview(
     }
 
 
+def build_clinching_scenarios(
+    next_week: int,
+    playoff_week_start: int,
+    playoff_teams: int,
+    latest_standings: list[dict[str, Any]],
+    upcoming: dict[str, Any] | None,
+) -> dict[str, Any] | None:
+    """Compute exact First-Round Bye & Playoff clinching scenarios for the regular-season finale."""
+    if next_week != playoff_week_start - 1 or not latest_standings or len(latest_standings) < playoff_teams + 1:
+        return None
+
+    opp_by_roster: dict[int, dict[str, Any]] = {}
+    if upcoming and upcoming.get("matchups"):
+        for m in upcoming["matchups"]:
+            ta, tb = m["team_a"], m["team_b"]
+            opp_by_roster[ta["roster_id"]] = tb
+            opp_by_roster[tb["roster_id"]] = ta
+
+    seed6 = latest_standings[playoff_teams - 1]
+    seed7 = latest_standings[playoff_teams]
+    field_locked = (seed6["wins"] - seed7["wins"]) >= 2
+
+    top6 = latest_standings[:playoff_teams]
+    s1, s2, s3 = top6[0], top6[1], top6[2]
+
+    def pf_diff(a: dict[str, Any], b: dict[str, Any]) -> float:
+        return round2(a["pf"] - b["pf"])
+
+    def need_outscore(a: dict[str, Any], b: dict[str, Any]) -> float:
+        return round2(b["pf"] - a["pf"] + 0.01)
+
+    scenarios: list[dict[str, Any]] = []
+    for team in top6:
+        rid = team["roster_id"]
+        opp = opp_by_roster.get(rid)
+        opp_name = opp["team_name"] if opp else "TBD"
+        opp_rec = opp["record"] if opp else ""
+        w = team["wins"]
+        paths: list[str] = []
+        tier = "Contender"
+        tier_cls = "neutral"
+        take = ""
+
+        # Compute exact paths to finish Top 2 (First-Round Bye; tiebreaker = Total PF)
+        if team["rank"] == 1 and w > s2["wins"]:
+            # 1-game lead over #2 and #3
+            paths = [
+                f"Win vs {opp_name}",
+                f"{s2['team_name']} loss",
+                f"{s3['team_name']} loss",
+                f"Stay ahead of {s3['team_name']} in total PF (lead: {pf_diff(team, s3):.2f})",
+                f"Stay ahead of {s2['team_name']} in total PF (lead: {pf_diff(team, s2):.2f})",
+            ]
+            tier = "Virtual Lock"
+            tier_cls = "lock"
+            take = (
+                f"Clinched playoffs and practically glued to a bye — would need a loss AND wins by both "
+                f"{s2['team_name']} and {s3['team_name']} plus massive PF swings to fall out of the Top 2."
+            )
+        elif team["rank"] == 2 and w == s3["wins"] and w == s1["wins"] - 1:
+            lead_s3 = pf_diff(team, s3)
+            need_s1 = need_outscore(team, s1)
+            paths = [
+                f"Win vs {opp_name} + {s3['team_name']} loss",
+                (
+                    f"Win + Stay ahead of {s3['team_name']} in total PF (lead: {lead_s3:.2f})"
+                    if lead_s3 >= 0
+                    else f"Win + Outscore {s3['team_name']} by {need_outscore(team, s3):.2f}+ in Week {next_week}"
+                ),
+                f"Win + {s1['team_name']} loss + Outscore {s1['team_name']} by {need_s1:.2f}+ in Week {next_week}",
+            ]
+            tier = "Controls Destiny"
+            tier_cls = "control"
+            take = (
+                f"Simple assignment: beat {opp_name} and protect a {lead_s3:.2f}-point PF cushion over {s3['team_name']} "
+                f"to lock in the #2 bye — or steal #1 if {s1['team_name']} stumbles."
+            )
+        elif team["rank"] == 3 and w == s2["wins"] and w == s1["wins"] - 1:
+            need_s2 = need_outscore(team, s2)
+            need_s1 = need_outscore(team, s1)
+            paths = [
+                f"Win vs {opp_name} + {s2['team_name']} loss",
+                f"Win + Outscore {s2['team_name']} by {need_s2:.2f}+ in Week {next_week}",
+                f"Win + {s1['team_name']} loss + Outscore {s1['team_name']} by {need_s1:.2f}+ in Week {next_week}",
+            ]
+            tier = "Needs Help"
+            tier_cls = "help"
+            take = (
+                f"Handle business against {opp_name} and root hard for a {s2['team_name']} slip-up — "
+                f"otherwise it takes a {need_s2:.2f}-point explosion to jump into the bye."
+            )
+        elif w == s2["wins"] - 1:
+            # 1 game behind #2 and #3: must win + both #2 and #3 lose + win PF tiebreaker over all 9-5 teams
+            rivals = [r for r in top6 if r["roster_id"] != rid and r["rank"] >= 2]
+            parts = [f"Win vs {opp_name}", f"{s2['team_name']} loss", f"{s3['team_name']} loss"]
+            needs_count = 0
+            for rv in rivals:
+                # If this rival plays team directly, team winning already guarantees rival has <= w wins (8-6)
+                if opp and rv["roster_id"] == opp["roster_id"]:
+                    continue
+                diff = pf_diff(team, rv)
+                if diff >= 0:
+                    parts.append(f"Stay ahead of {rv['team_name']} in PF (lead: {diff:.2f})")
+                else:
+                    needs_count += 1
+                    parts.append(f"Outscore {rv['team_name']} by {need_outscore(team, rv):.2f}+ in Week {next_week}")
+            paths = [" + ".join(parts)]
+            if needs_count <= 1 and need_outscore(team, s2) < 15:
+                tier = "Live Chaos Path"
+                tier_cls = "chaos"
+                take = (
+                    f"Only {need_outscore(team, s2):.2f} PF behind {s2['team_name']}! Beat {opp_name} and get "
+                    f"losses from both 9-4 squads to crash the bye party."
+                )
+            elif needs_count <= 2:
+                tier = "Longshot Chaos"
+                tier_cls = "chaos"
+                take = (
+                    f"Needs a win over {opp_name}, losses from both {s2['team_name']} and {s3['team_name']}, "
+                    f"and a massive {need_outscore(team, s2):.2f}+ point surge over {s2['team_name']}."
+                )
+            else:
+                tier = "Miracle Parlay"
+                tier_cls = "miracle"
+                take = (
+                    f"Mathematically alive on a ventilator: needs a win over {opp_name}, double upsets above, "
+                    f"and a historic 130+ point Week {next_week} PF swing."
+                )
+        else:
+            paths = [f"Win vs {opp_name} and win tiebreakers for Top 2 seed"]
+
+        scenarios.append({
+            "seed": team["rank"],
+            "roster_id": rid,
+            "team_name": team["team_name"],
+            "manager": team["manager"],
+            "avatar": team["avatar"],
+            "record": team["record"],
+            "streak": team["streak"],
+            "pf": team["pf"],
+            "opponent": opp_name,
+            "opponent_record": opp_rec,
+            "tier": tier,
+            "tier_cls": tier_cls,
+            "goal": "Clinches First-Round Bye with:",
+            "paths": paths,
+            "take": take,
+        })
+
+    # Find highest-PF eliminated team for maximum league-chat banter
+    elim = latest_standings[playoff_teams:]
+    unluckiest_elim = max(elim, key=lambda r: r["pf"]) if elim else None
+    banner_sub = (
+        f"All 6 playoff spots are locked heading into Week {next_week} — and all 6 contenders are still mathematically alive for a First-Round Bye (Seeds 1 & 2)."
+        if field_locked
+        else f"Regular-season finale stakes for Week {next_week}: every path to a First-Round Bye and playoff lock."
+    )
+    if field_locked and unluckiest_elim:
+        pf_rank = sorted(latest_standings, key=lambda r: r["pf"], reverse=True).index(unluckiest_elim) + 1
+        banner_sub += (
+            f" Pour one out for #{unluckiest_elim['rank']} {unluckiest_elim['team_name']} ({unluckiest_elim['record']}), "
+            f"eliminated despite ranking #{pf_rank} in total PF ({unluckiest_elim['pf']:,.2f})."
+        )
+
+    return {
+        "week": next_week,
+        "field_locked": field_locked,
+        "headline": f"Week {next_week} Playoff & Bye Clinching Scenarios",
+        "banner": banner_sub,
+        "scenarios": scenarios,
+    }
+
+
 def build_data() -> dict[str, Any]:
     league = fetch_json(f"{SLEEPER_BASE}/league/{LEAGUE_ID}")
     nfl_state = fetch_json(f"{SLEEPER_BASE}/state/nfl")
@@ -1097,18 +1270,22 @@ def build_data() -> dict[str, Any]:
         )
 
         playoff_picture = []
+        field_is_locked = weeks_left > 0 and (seed6["wins"] - seed7["wins"]) > weeks_left
         for idx, row in enumerate(standings_rows[:8], start=1):
             if idx <= 2:
-                status = "First-Round Bye"
+                status = "First-Round Bye (Clinched Playoffs)" if field_is_locked else "First-Round Bye"
             elif idx < playoff_teams:
-                status = "Playoff Field"
+                status = "Clinched Playoffs" if field_is_locked else "Playoff Field"
             elif idx == playoff_teams:
-                status = "Last Team In"
+                status = "Clinched Playoffs (#6)" if field_is_locked else "Last Team In"
             elif idx == playoff_teams + 1:
-                status = "First Team Out (Bubble)"
+                status = "Eliminated (First Out)" if field_is_locked else "First Team Out (Bubble)"
             else:
                 gb = seed6["wins"] - row["wins"]
-                status = f"On the Bubble ({gb} GB)" if gb > 0 else "On the Bubble (PF Tiebreaker)"
+                if field_is_locked or gb > weeks_left:
+                    status = f"Eliminated ({gb} GB)"
+                else:
+                    status = f"On the Bubble ({gb} GB)" if gb > 0 else "On the Bubble (PF Tiebreaker)"
             playoff_picture.append({
                 "seed": idx,
                 "roster_id": row["roster_id"],
@@ -1226,6 +1403,14 @@ def build_data() -> dict[str, Any]:
         playoff_teams=playoff_teams,
     )
 
+    clinching_scenarios = build_clinching_scenarios(
+        next_week=latest_week + 1,
+        playoff_week_start=playoff_week_start,
+        playoff_teams=playoff_teams,
+        latest_standings=latest_standings,
+        upcoming=upcoming,
+    )
+
     return {
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
         "next_dispatch_at": next_tuesday_iso(),
@@ -1242,6 +1427,7 @@ def build_data() -> dict[str, Any]:
         },
         "latest_week": latest_week,
         "upcoming": upcoming,
+        "clinching_scenarios": clinching_scenarios,
         "draft_order": draft_order,
         "team_profiles": team_profiles,
         "weeks": weeks_out,
