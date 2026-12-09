@@ -329,6 +329,11 @@
     "pos": "RB",
     "team": "LAC"
   },
+  "11648": {
+    "name": "Kedon Slovis",
+    "pos": "QB",
+    "team": "ARI"
+  },
   "11651": {
     "name": "Isaac Guerendo",
     "pos": "RB",
@@ -372,7 +377,7 @@
   "12457": {
     "name": "Jaydon Blue",
     "pos": "RB",
-    "team": "PHI"
+    "team": "FA"
   },
   "12467": {
     "name": "Jordan James",
@@ -548,6 +553,11 @@
     "name": "Jalen Milroe",
     "pos": "QB",
     "team": "SEA"
+  },
+  "12511": {
+    "name": "Will Howard",
+    "pos": "QB",
+    "team": "PIT"
   },
   "12512": {
     "name": "Quinshon Judkins",
@@ -1154,6 +1164,11 @@
     "pos": "QB",
     "team": "WAS"
   },
+  "2359": {
+    "name": "Ameer Abdullah",
+    "pos": "RB",
+    "team": "JAX"
+  },
   "2449": {
     "name": "Stefon Diggs",
     "pos": "WR",
@@ -1567,7 +1582,7 @@
   "6806": {
     "name": "J.K. Dobbins",
     "pos": "RB",
-    "team": "DEN"
+    "team": "JAX"
   },
   "6813": {
     "name": "Jonathan Taylor",
@@ -1585,9 +1600,9 @@
     "team": "CHI"
   },
   "6828": {
-    "name": "AJ Dillon",
+    "name": "A.J. Dillon",
     "pos": "RB",
-    "team": "CAR"
+    "team": "PHI"
   },
   "6853": {
     "name": "Van Jefferson",
@@ -1603,6 +1618,11 @@
     "name": "Jalen Hurts",
     "pos": "QB",
     "team": "PHI"
+  },
+  "6918": {
+    "name": "Salvon Ahmed",
+    "pos": "RB",
+    "team": "CHI"
   },
   "6931": {
     "name": "DeeJay Dallas",
@@ -1627,7 +1647,7 @@
   "7049": {
     "name": "Jauan Jennings",
     "pos": "WR",
-    "team": "MIN"
+    "team": "FA"
   },
   "7083": {
     "name": "Tyler Huntley",
@@ -1682,7 +1702,7 @@
   "7561": {
     "name": "Elijah Mitchell",
     "pos": "RB",
-    "team": "PHI"
+    "team": "FA"
   },
   "7562": {
     "name": "Tutu Atwell",
