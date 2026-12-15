@@ -45,12 +45,10 @@
       </a>
 
       <nav class="nav-links" aria-label="Section navigation">
-        <a href="#awards">Awards</a>
-        <a href="#scoreboard">Scoreboard</a>
-        <a href="#standings">Standings</a>
-        <a href="#postseason">Playoffs &amp; Draft</a>
-        <a href="#clinching">Clinching</a>
-        <a href="#preview">Next Week</a>
+        <a href="#playoffs-stage">Playoffs</a>
+        <a href="#postseason">Seeds &amp; Draft</a>
+        <a href="#standings">Final Standings</a>
+        <a href="#scoreboard">Week 14</a>
         <a href="#pulse">Team Pulse</a>
       </nav>
 
@@ -82,8 +80,8 @@
           />
           <div class="hero-scrim">
             <div class="edition-meta">
-              <span class="holiday-tag" id="hero-holiday-tag">Thanksgiving Edition</span>
-              <span id="hero-date-label">Week 11 · Nov 24, 2026</span>
+              <span class="holiday-tag" id="hero-holiday-tag">Playoffs Edition</span>
+              <span id="hero-date-label">Week 14 · Dec 15, 2026</span>
               <span>Tuesday Morning Dispatch</span>
             </div>
             <h1 class="hero-headline" id="hero-headline">Tier 1 Trauma</h1>
@@ -95,6 +93,21 @@
 
         <!-- Weekly Vitals Strip -->
         <div class="vitals-grid" id="vitals-grid" aria-label="Weekly scoring vitals"></div>
+      </div>
+    </section>
+
+    <!-- PLAYOFFS MAIN STAGE (Scoring Champion + Round 1 Matchups + Byes) -->
+    <section class="section-block playoffs-stage" id="playoffs-stage" style="display:none">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="playoffs-stage-heading">Playoff Matchups Main Stage · Round 1</h2>
+            <p class="section-subtitle" id="playoffs-stage-sub">Week 15 elimination bracket with projected winners, losers, and final scores. Round 2 re-seeds in Week 16.</p>
+          </div>
+        </div>
+        <div class="scoring-champ-banner" id="scoring-champ-banner"></div>
+        <div class="playoff-main-grid" id="playoff-main-grid"></div>
+        <div class="playoff-byes-grid" id="playoff-byes-grid"></div>
       </div>
     </section>
 
@@ -241,21 +254,42 @@
           <div>
             <div class="section-header">
               <div>
-                <h2 class="section-title">Projected Draft Order</h2>
-                <p class="section-subtitle">Anti-tanking Max PF order for non-playoff teams (1.01–1.06); reverse seed for 1.07–1.12.</p>
+                <h2 class="section-title">2027 Rookie Draft Order</h2>
+                <p class="section-subtitle">Clearly split between picks locked in stone (non-playoff Max PF) and playoff picks subject to final postseason finish.</p>
               </div>
             </div>
-            <div class="table-wrap">
+            <div class="draft-block-header locked">
+              <span class="draft-badge locked">LOCKED IN STONE</span>
+              <span>Picks 1.01–1.06 · Non-Playoff Teams by Lowest Max PF</span>
+            </div>
+            <div class="table-wrap" style="margin-bottom:14px">
               <table class="data-table">
                 <thead>
                   <tr>
                     <th>Pick</th>
                     <th>Team</th>
+                    <th>Status</th>
+                    <th class="num">Final Max PF</th>
+                  </tr>
+                </thead>
+                <tbody id="draft-locked-body"></tbody>
+              </table>
+            </div>
+            <div class="draft-block-header provisional">
+              <span class="draft-badge provisional">SUBJECT TO PLAYOFFS</span>
+              <span>Picks 1.07–1.12 · Playoff Teams (Reverse Final Playoff Finish)</span>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Proj</th>
+                    <th>Team</th>
                     <th>Basis</th>
                     <th class="num">Max PF</th>
                   </tr>
                 </thead>
-                <tbody id="draft-body"></tbody>
+                <tbody id="draft-tbd-body"></tbody>
               </table>
             </div>
           </div>

@@ -97,6 +97,7 @@
       flame: '<path d="M12 2c2.5 3.5 6 6.5 6 11a6 6 0 1 1-12 0c0-2.8 1.6-5.4 3.5-7.2 0 1.8.8 3 2 3.5C11.2 6.8 11.5 4.2 12 2z"/>',
       skull: '<circle cx="12" cy="10" r="7"/><path d="M9 17v3h6v-3M9.5 10h.01M14.5 10h.01"/>',
       clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+      trophy: '<path d="M6 9H4a2 2 0 0 1-2-2V5h4M18 9h2a2 2 0 0 0 2-2V5h-4M6 4h12v6a6 6 0 0 1-12 0V4zM12 16v4M8 20h8"/>',
     };
     const inner = paths[motif] || '<path d="M2 12h4l2.5-6 3.5 12 2.5-6H22"/>';
     return `<svg class="holiday-motif-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${inner}</svg>`;
@@ -300,8 +301,12 @@
   }
 
   function renderStandings(weekObj) {
-    document.getElementById("standings-heading").textContent = `Standings Through Week ${weekObj.week}`;
+    const isFinalReg = weekObj.week === (state.data.league.playoff_week_start - 1);
+    document.getElementById("standings-heading").textContent = isFinalReg
+      ? `Final Regular Season Standings (Week ${weekObj.week})`
+      : `Standings Through Week ${weekObj.week}`;
     const rows = weekObj.standings.slice();
+    const maxPfLeaderId = rows.reduce((best, r) => (!best || r.pf > best.pf ? r : best), null)?.roster_id;
     const key = state.sortKey;
     const dir = state.sortDir === "asc" ? 1 : -1;
 
@@ -321,13 +326,17 @@
     tbody.innerHTML = rows
       .map((r, idx) => {
         const isCutline = state.sortKey === "rank" && state.sortDir === "asc" && idx + 1 === playoffCut;
+        const champBadge =
+          isFinalReg && r.roster_id === maxPfLeaderId
+            ? '<span class="scoring-champ-tag">Scoring Champ</span>'
+            : "";
         return `
           <tr class="${isCutline ? "cutline-row" : ""}">
             <td class="rank-num">${r.rank}</td>
             <td>
               <div class="team-cell">
                 ${avatarHtml(r.team_name, r.avatar)}
-                <span>${escapeHtml(r.team_name)}</span>
+                <span>${escapeHtml(r.team_name)}${champBadge}</span>
               </div>
             </td>
             <td>${escapeHtml(r.manager)}</td>
@@ -362,12 +371,12 @@
           <div class="playoff-pill-meta">${escapeHtml(s1.record)} &amp; ${escapeHtml(s2.record)}</div>
         </div>
         <div class="playoff-pill">
-          <div class="playoff-pill-label">Last Team In (#${playoffCut})</div>
+          <div class="playoff-pill-label">#${playoffCut} Seed (Playoffs)</div>
           <div class="playoff-pill-team">${escapeHtml(lastIn.team_name)}</div>
           <div class="playoff-pill-meta">${escapeHtml(lastIn.record)} · ${fmt(lastIn.pf)} PF</div>
         </div>
         <div class="playoff-pill bubble">
-          <div class="playoff-pill-label">First Team Out (#${playoffCut + 1})</div>
+          <div class="playoff-pill-label">First Out (#${playoffCut + 1})</div>
           <div class="playoff-pill-team">${escapeHtml(firstOut.team_name)}</div>
           <div class="playoff-pill-meta">${escapeHtml(firstOut.record)} · ${fmt(firstOut.pf)} PF</div>
         </div>
@@ -394,20 +403,40 @@
       })
       .join("");
 
-    const dBody = document.getElementById("draft-body");
-    dBody.innerHTML = state.data.draft_order
-      .map((d, idx) => {
-        const isLotteryCut = idx === 5;
-        return `
-          <tr class="${isLotteryCut ? "cutline-row" : ""}">
+    const lockedBody = document.getElementById("draft-locked-body");
+    const tbdBody = document.getElementById("draft-tbd-body");
+    const lockedPicks = state.data.draft_order.filter((d) => d.lottery);
+    const tbdPicks = state.data.draft_order.filter((d) => !d.lottery);
+
+    if (lockedBody) {
+      lockedBody.innerHTML = lockedPicks
+        .map(
+          (d) => `
+          <tr>
             <td class="rank-num">${escapeHtml(d.pick)}</td>
-            <td style="color:var(--text-primary);font-weight:600">${escapeHtml(d.team_name)}</td>
+            <td style="color:var(--text-primary);font-weight:600">${escapeHtml(d.team_name)} <small style="color:var(--text-muted)">(${escapeHtml(d.record)})</small></td>
+            <td><span class="status-tag" style="color:#4ade80">${escapeHtml(d.basis)}</span></td>
+            <td class="num">${fmt(d.max_pf)}</td>
+          </tr>
+        `
+        )
+        .join("");
+    }
+
+    if (tbdBody) {
+      tbdBody.innerHTML = tbdPicks
+        .map(
+          (d) => `
+          <tr>
+            <td class="rank-num">${escapeHtml(d.pick)}</td>
+            <td style="color:var(--text-primary);font-weight:600">${escapeHtml(d.team_name)} <small style="color:var(--text-muted)">(${escapeHtml(d.record)})</small></td>
             <td><span class="status-tag">${escapeHtml(d.basis)}</span></td>
             <td class="num">${fmt(d.max_pf)}</td>
           </tr>
-        `;
-      })
-      .join("");
+        `
+        )
+        .join("");
+    }
   }
 
   function renderTeamPulse() {
@@ -704,6 +733,106 @@
       .join("");
   }
 
+  function renderPlayoffStage() {
+    const section = document.getElementById("playoffs-stage");
+    const ps = state.data.playoff_stage;
+    if (!section || !ps || !ps.round1 || !ps.round1.length) {
+      if (section) section.style.display = "none";
+      return;
+    }
+
+    section.style.display = "block";
+    // Hide regular-season upcoming preview when Playoff Main Stage is active
+    const prevSec = document.getElementById("preview");
+    if (prevSec) prevSec.style.display = "none";
+
+    document.getElementById("playoffs-stage-heading").textContent =
+      `Playoff Matchups Main Stage · Week ${ps.round_week} Round 1`;
+    document.getElementById("playoffs-stage-sub").textContent =
+      `Official Round 1 elimination matchups with projected winners, losers, and final scores. Round 2 re-seeds in Week ${ps.semis_week} → Championship in Week ${ps.finals_week}.`;
+
+    const sc = ps.scoring_champion;
+    if (sc) {
+      document.getElementById("scoring-champ-banner").innerHTML = `
+        <div>
+          <div class="champ-kicker">2026 Regular Season Scoring Champion · #1 Overall Seed</div>
+          <div class="champ-title">${escapeHtml(sc.team_name)}</div>
+          <div class="champ-sub">@${escapeHtml(sc.manager)} · Finished ${escapeHtml(sc.record)} (${escapeHtml(sc.streak)}) with a league-best ${fmt(sc.pf)} total points.</div>
+        </div>
+        <div class="champ-metrics">
+          <div class="champ-metric"><span>Total PF</span><strong>${fmt(sc.pf)}</strong></div>
+          <div class="champ-metric"><span>Avg PPG</span><strong>${fmt(sc.ppg)}</strong></div>
+          <div class="champ-metric"><span>Max PF</span><strong>${fmt(sc.max_pf)}</strong></div>
+        </div>
+      `;
+    }
+
+    document.getElementById("playoff-main-grid").innerHTML = ps.round1
+      .map((m) => {
+        const w = m.projected_winner;
+        const l = m.projected_loser;
+        return `
+          <article class="playoff-stage-card">
+            <div class="stage-top">
+              <span class="stage-round-label">${escapeHtml(m.label)}</span>
+              ${m.is_upset_projected ? '<span class="stage-upset-pill">Projected Upset</span>' : ""}
+            </div>
+            <div class="stage-team-row proj-win">
+              <div class="stage-team-left">
+                ${avatarHtml(w.team_name, w.avatar)}
+                <div style="min-width:0">
+                  <span class="stage-role-tag win">Projected Winner</span>
+                  <div class="stage-team-name">#${w.seed} ${escapeHtml(w.team_name)}</div>
+                  <div class="stage-team-sub">@${escapeHtml(w.manager)} · ${escapeHtml(w.record)} (${escapeHtml(w.streak)}) · ${fmt(w.pf)} PF</div>
+                </div>
+              </div>
+              <div class="stage-proj-score">
+                <strong>${fmt(w.projected_points)}</strong>
+                <span>Proj Final</span>
+              </div>
+            </div>
+            <div class="stage-team-row proj-loss">
+              <div class="stage-team-left">
+                ${avatarHtml(l.team_name, l.avatar)}
+                <div style="min-width:0">
+                  <span class="stage-role-tag loss">Projected Loser</span>
+                  <div class="stage-team-name">#${l.seed} ${escapeHtml(l.team_name)}</div>
+                  <div class="stage-team-sub">@${escapeHtml(l.manager)} · ${escapeHtml(l.record)} (${escapeHtml(l.streak)}) · ${fmt(l.pf)} PF</div>
+                </div>
+              </div>
+              <div class="stage-proj-score">
+                <strong>${fmt(l.projected_points)}</strong>
+                <span>Proj Final</span>
+              </div>
+            </div>
+            <div class="stage-scoreline">
+              <span>Projected Final: <strong>${escapeHtml(m.projected_score_line)}</strong></span>
+              <span>Margin: +${fmt(m.projected_margin)} pts</span>
+            </div>
+            <p class="stage-storyline">${escapeHtml(m.storyline)}</p>
+          </article>
+        `;
+      })
+      .join("");
+
+    document.getElementById("playoff-byes-grid").innerHTML = (ps.byes || [])
+      .map(
+        (b) => `
+        <div class="bye-card">
+          <div class="stage-team-left">
+            ${avatarHtml(b.team_name, b.avatar)}
+            <div style="min-width:0">
+              <div class="stage-team-name">#${b.seed} ${escapeHtml(b.team_name)} <span class="matchup-rec">(${escapeHtml(b.record)}, ${escapeHtml(b.streak)})</span></div>
+              <div class="stage-team-sub">${escapeHtml(b.note)}</div>
+            </div>
+          </div>
+          <span class="bye-badge">Round 1 Bye</span>
+        </div>
+      `
+      )
+      .join("");
+  }
+
   async function init() {
     try {
       const resp = await fetch("data/league-data.json", { cache: "no-store" });
@@ -725,8 +854,11 @@
 
       bindEvents();
       renderCurrentWeek();
+      renderPlayoffStage();
       renderClinchingScenarios();
-      renderUpcomingPreview();
+      if (!state.data.playoff_stage) {
+        renderUpcomingPreview();
+      }
       renderTeamPulse();
       startCountdown(state.data.next_dispatch_at);
     } catch (err) {

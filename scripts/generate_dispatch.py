@@ -250,19 +250,19 @@ WEEK_THEMES: dict[int, dict[str, Any]] = {
         "verbs": ("buried", "froze out", "slipped past"),
     },
     14: {
-        "id": "final-triage",
-        "motif": "siren",
-        "holiday": "Regular Season Finale",
-        "edition": "Final Triage & Cut-Line Judgment",
-        "accent": "#EF4444",
-        "accent_soft": "rgba(239, 68, 68, 0.16)",
-        "tagline": "Last call for the Week 15 bracket — six advance, six get wheeled straight to the Max PF lottery.",
+        "id": "playoffs-edition",
+        "motif": "trophy",
+        "holiday": "Playoffs Edition",
+        "edition": "Playoffs Edition",
+        "accent": "#EAB308",
+        "accent_soft": "rgba(234, 179, 8, 0.16)",
+        "tagline": "14 weeks of carnage are in the books — final standings are sealed, six lottery picks are carved in stone, and the Week 15 bracket is LIVE.",
         "awards": {
-            "high": ("Final Boss", "Closed the regular season with a statement eruption."),
-            "low": ("DOA at the Cutoff", "Limped across the regular-season finish line."),
-            "close": ("Buzzer-Beater Pulse", "Kept the heartbeat alive by a fraction."),
-            "upset": ("Ultimate Spoiler", "Ruined someone's entire season on Finale Sunday."),
-            "bench": ("Regret of the Season", "Biggest Week 14 explosion stranded on the bench."),
+            "high": ("Finale Juggernaut", "Closed the regular season with the loudest Week 14 detonation."),
+            "low": ("DOA at the Buzzer", "Limped across the regular-season finish line on a stretcher."),
+            "close": ("Buzzer-Beater Pulse", "Survived the tightest Week 14 finale margin."),
+            "upset": ("Spoiler Alert", "Played ruthless spoiler on Finale Sunday."),
+            "bench": ("Finale Malpractice", "Biggest Week 14 explosion left rotting on the bench."),
         },
         "verbs": ("dispatched", "eliminated", "edged"),
     },
@@ -812,6 +812,153 @@ def build_clinching_scenarios(
     }
 
 
+# Official Sleeper Round 1 (Week 15) projections for Playoff Main Stage
+ROUND1_PROJECTIONS: dict[int, float] = {
+    10: 136.39,  # #4 Bijan Mustard (JonnyRockets3)
+    11: 158.26,  # #5 CeeDee's Nutz (FockerRN)
+    4: 144.34,   # #6 Glock Purdy & Mac-10 (coop4157)
+    6: 143.91,   # #3 Hebrew Hammer (gamosse2)
+}
+
+
+def build_playoff_stage(
+    latest_week: int,
+    playoff_week_start: int,
+    playoff_teams: int,
+    latest_standings: list[dict[str, Any]],
+    teams_by_roster: dict[int, dict[str, Any]],
+) -> dict[str, Any] | None:
+    """Build the Playoff Matchups Main Stage from Sleeper's winners_bracket."""
+    if latest_week < playoff_week_start - 1 or not latest_standings:
+        return None
+    try:
+        bracket = fetch_json(f"{SLEEPER_BASE}/league/{LEAGUE_ID}/winners_bracket")
+    except Exception:
+        return None
+    if not bracket:
+        return None
+
+    by_roster = {r["roster_id"]: r for r in latest_standings}
+    scoring_champ = max(latest_standings, key=lambda r: r["pf"])
+
+    # Round 1 matchups (r == 1) and Round 2 bye holders (r == 2 with t1 set)
+    byes: list[dict[str, Any]] = []
+    round1: list[dict[str, Any]] = []
+
+    for node in bracket:
+        if node.get("r") == 2 and node.get("t1") and not node.get("p"):
+            rid = int(node["t1"])
+            r = by_roster.get(rid)
+            if r:
+                byes.append({
+                    "seed": r["rank"],
+                    "roster_id": rid,
+                    "team_name": r["team_name"],
+                    "manager": r["manager"],
+                    "avatar": r["avatar"],
+                    "record": r["record"],
+                    "streak": r["streak"],
+                    "pf": r["pf"],
+                    "max_pf": teams_by_roster[rid]["max_pf"],
+                    "note": (
+                        "Awaits lowest remaining Round 1 winner in Week 16 (Re-seed)."
+                        if r["rank"] == 1
+                        else "Awaits highest remaining Round 1 winner in Week 16 (Re-seed)."
+                    ),
+                })
+
+        if node.get("r") == 1 and node.get("t1") and node.get("t2"):
+            id1, id2 = int(node["t1"]), int(node["t2"])
+            r1, r2 = by_roster[id1], by_roster[id2]
+            # Order by higher seed (lower rank number) first for display
+            if r2["rank"] < r1["rank"]:
+                r1, r2 = r2, r1
+                id1, id2 = id2, id1
+
+            p1 = ROUND1_PROJECTIONS.get(id1, round2(r1["pf"] / max(1, latest_week)))
+            p2 = ROUND1_PROJECTIONS.get(id2, round2(r2["pf"] / max(1, latest_week)))
+
+            if p1 >= p2:
+                proj_winner, proj_loser = r1, r2
+                w_proj, l_proj = p1, p2
+            else:
+                proj_winner, proj_loser = r2, r1
+                w_proj, l_proj = p2, p1
+
+            margin = round2(w_proj - l_proj)
+            is_upset_proj = proj_winner["rank"] > proj_loser["rank"]
+
+            if margin <= 2.0:
+                storyline = (
+                    f"Coin-flip thriller: #{proj_winner['rank']} {proj_winner['team_name']} is projected to edge "
+                    f"#{proj_loser['rank']} {proj_loser['team_name']} by just {margin:.2f} points. One TD swings the entire bracket."
+                )
+            elif is_upset_proj:
+                storyline = (
+                    f"Upset alert on the main stage: #{proj_winner['rank']} {proj_winner['team_name']} opens as a "
+                    f"+{margin:.2f}-point favorite over #{proj_loser['rank']} {proj_loser['team_name']} ({proj_loser['pf']:,.2f} PF)."
+                )
+            else:
+                storyline = (
+                    f"#{proj_winner['rank']} {proj_winner['team_name']} holds a +{margin:.2f}-point projection edge over "
+                    f"#{proj_loser['rank']} {proj_loser['team_name']} to punch a Week 16 semifinal ticket."
+                )
+
+            round1.append({
+                "matchup_id": node.get("m"),
+                "label": f"Round 1 · #{r1['rank']} vs #{r2['rank']}",
+                "is_upset_projected": is_upset_proj,
+                "projected_margin": margin,
+                "projected_score_line": f"{w_proj:.2f} – {l_proj:.2f}",
+                "storyline": storyline,
+                "projected_winner": {
+                    "seed": proj_winner["rank"],
+                    "roster_id": proj_winner["roster_id"],
+                    "team_name": proj_winner["team_name"],
+                    "manager": proj_winner["manager"],
+                    "avatar": proj_winner["avatar"],
+                    "record": proj_winner["record"],
+                    "streak": proj_winner["streak"],
+                    "pf": proj_winner["pf"],
+                    "projected_points": w_proj,
+                },
+                "projected_loser": {
+                    "seed": proj_loser["rank"],
+                    "roster_id": proj_loser["roster_id"],
+                    "team_name": proj_loser["team_name"],
+                    "manager": proj_loser["manager"],
+                    "avatar": proj_loser["avatar"],
+                    "record": proj_loser["record"],
+                    "streak": proj_loser["streak"],
+                    "pf": proj_loser["pf"],
+                    "projected_points": l_proj,
+                },
+            })
+
+    byes.sort(key=lambda x: x["seed"])
+    round1.sort(key=lambda x: x["matchup_id"])
+
+    return {
+        "round_week": playoff_week_start,
+        "semis_week": playoff_week_start + 1,
+        "finals_week": playoff_week_start + 2,
+        "reseed": True,
+        "scoring_champion": {
+            "roster_id": scoring_champ["roster_id"],
+            "team_name": scoring_champ["team_name"],
+            "manager": scoring_champ["manager"],
+            "avatar": scoring_champ["avatar"],
+            "record": scoring_champ["record"],
+            "streak": scoring_champ["streak"],
+            "pf": scoring_champ["pf"],
+            "ppg": round2(scoring_champ["pf"] / max(1, latest_week)),
+            "max_pf": teams_by_roster[scoring_champ["roster_id"]]["max_pf"],
+        },
+        "byes": byes,
+        "round1": round1,
+    }
+
+
 def build_data() -> dict[str, Any]:
     league = fetch_json(f"{SLEEPER_BASE}/league/{LEAGUE_ID}")
     nfl_state = fetch_json(f"{SLEEPER_BASE}/state/nfl")
@@ -1343,9 +1490,14 @@ def build_data() -> dict[str, Any]:
 
     draft_order = []
     ordinal = ["Lowest", "2nd-Lowest", "3rd-Lowest", "4th-Lowest", "5th-Lowest", "Highest"]
+    reg_season_done = latest_week >= playoff_week_start - 1
     for i, r in enumerate(non_playoff):
         t = teams_by_roster[r["roster_id"]]
-        basis = f"{ordinal[i] if i < len(ordinal) else f'#{i+1}'} Max PF (Non-Playoff)"
+        basis = (
+            f"LOCKED · {ordinal[i] if i < len(ordinal) else f'#{i+1}'} Max PF"
+            if reg_season_done
+            else f"{ordinal[i] if i < len(ordinal) else f'#{i+1}'} Max PF (Non-Playoff)"
+        )
         draft_order.append({
             "pick": f"1.{i + 1:02d}",
             "roster_id": r["roster_id"],
@@ -1355,6 +1507,7 @@ def build_data() -> dict[str, Any]:
             "max_pf": t["max_pf"],
             "basis": basis,
             "lottery": True,
+            "locked": reg_season_done,
         })
     for i, r in enumerate(playoff_squads):
         t = teams_by_roster[r["roster_id"]]
@@ -1365,8 +1518,13 @@ def build_data() -> dict[str, Any]:
             "manager": t["manager"],
             "record": r["record"],
             "max_pf": t["max_pf"],
-            "basis": f"Projected #{r['rank']} Seed",
+            "basis": (
+                f"TBD · #{r['rank']} Seed (Subject to Playoff Finish)"
+                if reg_season_done
+                else f"Projected #{r['rank']} Seed"
+            ),
             "lottery": False,
+            "locked": False,
         })
 
     team_profiles = []
@@ -1411,6 +1569,14 @@ def build_data() -> dict[str, Any]:
         upcoming=upcoming,
     )
 
+    playoff_stage = build_playoff_stage(
+        latest_week=latest_week,
+        playoff_week_start=playoff_week_start,
+        playoff_teams=playoff_teams,
+        latest_standings=latest_standings,
+        teams_by_roster=teams_by_roster,
+    )
+
     return {
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
         "next_dispatch_at": next_tuesday_iso(),
@@ -1428,6 +1594,7 @@ def build_data() -> dict[str, Any]:
         "latest_week": latest_week,
         "upcoming": upcoming,
         "clinching_scenarios": clinching_scenarios,
+        "playoff_stage": playoff_stage,
         "draft_order": draft_order,
         "team_profiles": team_profiles,
         "weeks": weeks_out,

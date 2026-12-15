@@ -354,6 +354,11 @@
     "pos": "RB",
     "team": "DET"
   },
+  "11762": {
+    "name": "Anthony Gould",
+    "pos": "WR",
+    "team": "IND"
+  },
   "11783": {
     "name": "Ryan Flournoy",
     "pos": "WR",
@@ -404,6 +409,11 @@
     "pos": "RB",
     "team": "CLE"
   },
+  "12473": {
+    "name": "Mitchell Evans",
+    "pos": "TE",
+    "team": "CAR"
+  },
   "12474": {
     "name": "Woody Marks",
     "pos": "RB",
@@ -438,6 +448,11 @@
     "name": "Tez Johnson",
     "pos": "WR",
     "team": "TB"
+  },
+  "12486": {
+    "name": "Dillon Gabriel",
+    "pos": "QB",
+    "team": "CLE"
   },
   "12487": {
     "name": "Terrance Ferguson",
@@ -584,6 +599,11 @@
     "pos": "WR",
     "team": "CHI"
   },
+  "12520": {
+    "name": "Xavier Restrepo",
+    "pos": "WR",
+    "team": "TEN"
+  },
   "12521": {
     "name": "Elijah Arroyo",
     "pos": "TE",
@@ -688,6 +708,11 @@
     "name": "DJ Uiagalelei",
     "pos": "QB",
     "team": "LAC"
+  },
+  "12787": {
+    "name": "Josh Williams",
+    "pos": "RB",
+    "team": "TB"
   },
   "12969": {
     "name": "Lan Larison",
@@ -994,6 +1019,11 @@
     "pos": "WR",
     "team": "BUF"
   },
+  "13403": {
+    "name": "Jam Miller",
+    "pos": "RB",
+    "team": "ATL"
+  },
   "13404": {
     "name": "Garrett Nussmeier",
     "pos": "QB",
@@ -1087,7 +1117,7 @@
   "13603": {
     "name": "Gregory Desrosiers Jr.",
     "pos": "RB",
-    "team": "NYG"
+    "team": "LAC"
   },
   "13670": {
     "name": "Harrison Wallace III",
@@ -1252,7 +1282,7 @@
   "4018": {
     "name": "Joe Mixon",
     "pos": "RB",
-    "team": "FA"
+    "team": "SEA"
   },
   "4033": {
     "name": "David Njoku",
@@ -1989,6 +2019,11 @@
     "pos": "RB",
     "team": "PIT"
   },
+  "829": {
+    "name": "Andy Dalton",
+    "pos": "QB",
+    "team": "ATL"
+  },
   "8408": {
     "name": "Jordan Mason",
     "pos": "RB",
@@ -2253,6 +2288,11 @@
     "name": "LAR D/ST",
     "pos": "DEF",
     "team": "LAR"
+  },
+  "LV": {
+    "name": "LV D/ST",
+    "pos": "DEF",
+    "team": "LV"
   },
   "MIA": {
     "name": "MIA D/ST",
