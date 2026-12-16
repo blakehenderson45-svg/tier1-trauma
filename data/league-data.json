@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:39:33.691689Z",
+  "generated_at": "2026-12-16T07:05:59.871211Z",
   "next_dispatch_at": "2026-12-22T14:30:00Z",
   "league": {
     "id": "1398719645564796928",
@@ -24,40 +24,12 @@
     },
     "matchups": [
       {
-        "matchup_id": 3,
+        "matchup_id": 2,
         "priority": 1,
         "stake": "Playoff Seeding Clash",
-        "favorite": "Bijan Mustard",
-        "edge": 1.4,
-        "blurb": "Heavyweight collision for Hanukkah & Playoff Opening: #2 Justin the Nix of time vs #4 Bijan Mustard. Loser drops valuable bye/seeding leverage.",
-        "team_a": {
-          "roster_id": 8,
-          "rank": 2,
-          "team_name": "Justin the Nix of time",
-          "manager": "JThompson77",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
-          "record": "10-4",
-          "streak": "W2",
-          "avg": 143.42
-        },
-        "team_b": {
-          "roster_id": 10,
-          "rank": 4,
-          "team_name": "Bijan Mustard",
-          "manager": "JonnyRockets3",
-          "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
-          "record": "9-5",
-          "streak": "W1",
-          "avg": 143.14
-        }
-      },
-      {
-        "matchup_id": 4,
-        "priority": 2,
-        "stake": "Bubble Survival",
         "favorite": "Hebrew Hammer",
-        "edge": 0.81,
-        "blurb": "Life-support week for Underdog vikings: beating #3 Hebrew Hammer keeps the dream alive \u2014 losing sends them straight to Max PF math.",
+        "edge": 10.54,
+        "blurb": "Contender check-in: Hebrew Hammer (10-4) and Glock Purdy & Mac-10 (8-6) collide with playoff seeding on the line. Expect zero mercy.",
         "team_a": {
           "roster_id": 6,
           "rank": 3,
@@ -69,80 +41,6 @@
           "avg": 137.48
         },
         "team_b": {
-          "roster_id": 7,
-          "rank": 7,
-          "team_name": "Underdog vikings",
-          "manager": "Minnesotavikings26",
-          "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
-          "record": "7-7",
-          "streak": "W1",
-          "avg": 139.99
-        }
-      },
-      {
-        "matchup_id": 5,
-        "priority": 3,
-        "stake": "Trap Game / Massacre Watch",
-        "favorite": "Malone Wilson Flynn & Co",
-        "edge": 47.52,
-        "blurb": "Classic trap alert: #1 Malone Wilson Flynn & Co should handle #12 Located Dreams (3-11), which means an upset would break the group chat.",
-        "team_a": {
-          "roster_id": 2,
-          "rank": 1,
-          "team_name": "Malone Wilson Flynn & Co",
-          "manager": "tlaud52",
-          "avatar": "",
-          "record": "11-3",
-          "streak": "W6",
-          "avg": 149.36
-        },
-        "team_b": {
-          "roster_id": 3,
-          "rank": 12,
-          "team_name": "Located Dreams",
-          "manager": "jwilhelm",
-          "avatar": "https://sleepercdn.com/uploads/b76e823281de40aa863f3d14b8a32630.jpg",
-          "record": "3-11",
-          "streak": "L3",
-          "avg": 100.88
-        }
-      },
-      {
-        "matchup_id": 1,
-        "priority": 3,
-        "stake": "Trap Game / Massacre Watch",
-        "favorite": "CeeDee's Nutz",
-        "edge": 24.71,
-        "blurb": "Classic trap alert: #5 CeeDee's Nutz should handle #11 Eliquis Hurts (3-11), which means an upset would break the group chat.",
-        "team_a": {
-          "roster_id": 11,
-          "rank": 5,
-          "team_name": "CeeDee's Nutz",
-          "manager": "FockerRN",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-          "record": "8-6",
-          "streak": "L1",
-          "avg": 138.16
-        },
-        "team_b": {
-          "roster_id": 12,
-          "rank": 11,
-          "team_name": "Eliquis Hurts",
-          "manager": "aaalexia",
-          "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
-          "record": "3-11",
-          "streak": "L1",
-          "avg": 106.12
-        }
-      },
-      {
-        "matchup_id": 6,
-        "priority": 4,
-        "stake": "Spoiler Alert",
-        "favorite": "Glock Purdy & Mac-10",
-        "edge": 41.51,
-        "blurb": "No-excuses spot for Glock Purdy & Mac-10 against BTFU. Glock Purdy & Mac-10 enters with a +41.5 form edge over BTFU.",
-        "team_a": {
           "roster_id": 4,
           "rank": 6,
           "team_name": "Glock Purdy & Mac-10",
@@ -151,25 +49,71 @@
           "record": "8-6",
           "streak": "L2",
           "avg": 132.43
-        },
-        "team_b": {
-          "roster_id": 1,
-          "rank": 9,
-          "team_name": "BTFU",
-          "manager": "EDRN45",
-          "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
-          "record": "4-10",
-          "streak": "L1",
-          "avg": 102.51
         }
       },
       {
-        "matchup_id": 2,
+        "matchup_id": 1,
+        "priority": 1,
+        "stake": "Playoff Seeding Clash",
+        "favorite": "Bijan Mustard",
+        "edge": 9.77,
+        "blurb": "Heavyweight collision for Hanukkah & Playoff Opening: #4 Bijan Mustard vs #5 CeeDee's Nutz. Loser drops valuable bye/seeding leverage.",
+        "team_a": {
+          "roster_id": 10,
+          "rank": 4,
+          "team_name": "Bijan Mustard",
+          "manager": "JonnyRockets3",
+          "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
+          "record": "9-5",
+          "streak": "W1",
+          "avg": 143.14
+        },
+        "team_b": {
+          "roster_id": 11,
+          "rank": 5,
+          "team_name": "CeeDee's Nutz",
+          "manager": "FockerRN",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+          "record": "8-6",
+          "streak": "L1",
+          "avg": 138.16
+        }
+      },
+      {
+        "matchup_id": 5,
+        "priority": 4,
+        "stake": "Spoiler Alert",
+        "favorite": "Underdog vikings",
+        "edge": 54.03,
+        "blurb": "#7 Underdog vikings (7-7) can't afford a slip-up against #10 Maye's Way (4-10) heading into Holiday Playoff Intake.",
+        "team_a": {
+          "roster_id": 7,
+          "rank": 7,
+          "team_name": "Underdog vikings",
+          "manager": "Minnesotavikings26",
+          "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
+          "record": "7-7",
+          "streak": "W1",
+          "avg": 139.99
+        },
+        "team_b": {
+          "roster_id": 9,
+          "rank": 10,
+          "team_name": "Maye's Way",
+          "manager": "RealSlimBrady9",
+          "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
+          "record": "4-10",
+          "streak": "L8",
+          "avg": 97.47
+        }
+      },
+      {
+        "matchup_id": 4,
         "priority": 4,
         "stake": "Spoiler Alert",
         "favorite": "AHHHLLL",
-        "edge": 28.02,
-        "blurb": "No-excuses spot for AHHHLLL against Maye's Way. AHHHLLL enters with a +28.0 form edge over Maye's Way.",
+        "edge": 25.24,
+        "blurb": "No-excuses spot for AHHHLLL against BTFU. AHHHLLL enters with a +25.2 form edge over BTFU.",
         "team_a": {
           "roster_id": 5,
           "rank": 8,
@@ -181,14 +125,14 @@
           "avg": 119.51
         },
         "team_b": {
-          "roster_id": 9,
-          "rank": 10,
-          "team_name": "Maye's Way",
-          "manager": "RealSlimBrady9",
-          "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
+          "roster_id": 1,
+          "rank": 9,
+          "team_name": "BTFU",
+          "manager": "EDRN45",
+          "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
           "record": "4-10",
-          "streak": "L8",
-          "avg": 97.47
+          "streak": "L1",
+          "avg": 102.51
         }
       }
     ]
