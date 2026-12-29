@@ -59,6 +59,11 @@
     "pos": "TE",
     "team": "DET"
   },
+  "10866": {
+    "name": "Aidan O'Connell",
+    "pos": "QB",
+    "team": "LV"
+  },
   "11068": {
     "name": "Mitch Tinsley",
     "pos": "WR",
@@ -193,6 +198,11 @@
     "name": "Blake Corum",
     "pos": "RB",
     "team": "LAR"
+  },
+  "11588": {
+    "name": "Jawhar Jordan",
+    "pos": "RB",
+    "team": "HOU"
   },
   "11589": {
     "name": "Trey Benson",
@@ -382,7 +392,7 @@
   "12457": {
     "name": "Jaydon Blue",
     "pos": "RB",
-    "team": "FA"
+    "team": "NO"
   },
   "12467": {
     "name": "Jordan James",
@@ -1115,7 +1125,7 @@
     "team": "ATL"
   },
   "13603": {
-    "name": "Gregory Desrosiers Jr.",
+    "name": "Gregory Desrosiers",
     "pos": "RB",
     "team": "LAC"
   },
@@ -1547,7 +1557,7 @@
   "6149": {
     "name": "Darius Slayton",
     "pos": "WR",
-    "team": "FA"
+    "team": "MIN"
   },
   "6271": {
     "name": "Olamide Zaccheaus",
@@ -1835,9 +1845,9 @@
     "team": "ATL"
   },
   "8116": {
-    "name": "Pierre Strong Jr.",
+    "name": "Pierre Strong",
     "pos": "RB",
-    "team": "GB"
+    "team": "PIT"
   },
   "8117": {
     "name": "Jalen Tolbert",
