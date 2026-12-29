@@ -915,7 +915,9 @@
     `;
 
     const tp = ps.third_place;
-    const cons = ps.consolation;
+    const fp = ps.fifth_place;
+    const consGames = ps.consolation_games || [];
+    const tbFinal = ps.toilet_bowl_final;
 
     document.getElementById("bracket-results").innerHTML = `
       <div class="bracket-round-title">Semifinals · Week 16 Verified Finals</div>
@@ -946,7 +948,7 @@
           .join("")}
       </div>
 
-      <div class="bracket-round-title">3rd Place Matchup (Week 17) &amp; Verified Consolation Result</div>
+      <div class="bracket-round-title">3rd Place Matchup (Week 17) &amp; 5th Place Final (Week 16)</div>
       <div class="playoff-main-grid">
         <article class="result-card">
           <div class="stage-top">
@@ -976,34 +978,52 @@
           <p class="result-note">Semifinal losers meet in Week 17 to decide 3rd and 4th place (picks 1.09 and 1.10).</p>
         </article>
 
-        <article class="result-card consolation">
-          <div class="stage-top">
-            <span class="stage-round-label">${escapeHtml(cons.label)}</span>
-            <span class="preview-fav">Margin: +${fmt(cons.margin)}</span>
-          </div>
-          <div class="result-row win">
-            <div class="stage-team-left">
-              ${avatarHtml(cons.winner.team_name, cons.winner.avatar)}
-              <div style="min-width:0">
-                <div class="stage-team-name">${escapeHtml(cons.winner.team_name)}</div>
-                <div class="stage-team-sub">@${escapeHtml(cons.winner.manager)} · Consolation Winner</div>
-              </div>
-            </div>
-            <span class="result-pts">${fmt(cons.winner.points)}</span>
-          </div>
-          <div class="result-row loss">
-            <div class="stage-team-left">
-              ${avatarHtml(cons.loser.team_name, cons.loser.avatar)}
-              <div style="min-width:0">
-                <div class="stage-team-name">${escapeHtml(cons.loser.team_name)}</div>
-                <div class="stage-team-sub">@${escapeHtml(cons.loser.manager)} · Final: ${escapeHtml(cons.loser.final_record)} (${escapeHtml(cons.loser.final_place)})</div>
-              </div>
-            </div>
-            <span class="result-pts">${fmt(cons.loser.points)}</span>
-          </div>
-          <p class="result-note">${escapeHtml(cons.note)}</p>
-        </article>
+        ${fp ? renderFinalCard(fp, "r1") : ""}
       </div>
+
+      ${
+        consGames.length
+          ? `
+        <div class="bracket-round-title">Losers &amp; Toilet Bowl Bracket · Week 16 Verified Results</div>
+        <div class="playoff-main-grid">
+          ${consGames.map((m) => renderFinalCard(m, "consolation")).join("")}
+          ${
+            tbFinal
+              ? `
+            <article class="result-card consolation">
+              <div class="stage-top">
+                <span class="stage-round-label">${escapeHtml(tbFinal.label)}</span>
+                <span class="stake-tag">${escapeHtml(tbFinal.status_badge)}</span>
+              </div>
+              <div class="result-row">
+                <div class="stage-team-left">
+                  ${avatarHtml(tbFinal.team_a.team_name, tbFinal.team_a.avatar)}
+                  <div style="min-width:0">
+                    <div class="stage-team-name">#${tbFinal.team_a.seed} ${escapeHtml(tbFinal.team_a.team_name)}</div>
+                    <div class="stage-team-sub">@${escapeHtml(tbFinal.team_a.manager)} · ${escapeHtml(tbFinal.team_a.reg_record)} (W1–14)</div>
+                  </div>
+                </div>
+                <span class="preview-fav">W17 TBD</span>
+              </div>
+              <div class="result-row">
+                <div class="stage-team-left">
+                  ${avatarHtml(tbFinal.team_b.team_name, tbFinal.team_b.avatar)}
+                  <div style="min-width:0">
+                    <div class="stage-team-name">#${tbFinal.team_b.seed} ${escapeHtml(tbFinal.team_b.team_name)}</div>
+                    <div class="stage-team-sub">@${escapeHtml(tbFinal.team_b.manager)} · ${escapeHtml(tbFinal.team_b.reg_record)} (W1–14)</div>
+                  </div>
+                </div>
+                <span class="preview-fav">W17 TBD</span>
+              </div>
+              <p class="result-note">Week 16 Toilet Bowl Semifinal losers face off in Week 17 (lottery draft picks 1.01–1.06 are already locked by W1–14 Max PF).</p>
+            </article>
+          `
+              : ""
+          }
+        </div>
+      `
+          : ""
+      }
     `;
 
     // 3. Regular Season Scoring Champion Banner
