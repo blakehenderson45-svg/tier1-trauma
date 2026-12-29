@@ -1739,6 +1739,176 @@ select {
   margin-left: 6px;
 }
 
+/* ---------- Championship Week 17 Spotlight & Verified Bracket ---------- */
+.champ-matchup-card {
+  background: linear-gradient(135deg, rgba(234, 179, 8, 0.13) 0%, rgba(18, 22, 30, 0.98) 55%, rgba(229, 57, 53, 0.1) 100%);
+  border: 1px solid rgba(234, 179, 8, 0.4);
+  border-top: 3px solid #eab308;
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 22px;
+}
+
+.champ-matchup-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.champ-status-badge {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: rgba(234, 179, 8, 0.18);
+  color: #eab308;
+}
+
+.champ-vs-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 16px;
+  align-items: center;
+}
+
+.champ-side {
+  background: rgba(11, 13, 17, 0.65);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.champ-vs-badge {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #eab308;
+  text-align: center;
+}
+
+.champ-path-note {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.champ-matchup-story {
+  margin: 14px 0 0;
+  font-size: 0.88rem;
+  color: #d3dae5;
+  line-height: 1.5;
+}
+
+.bracket-round-title {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--text-muted);
+  margin: 22px 0 10px;
+}
+
+.result-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.result-card.semi {
+  border-top: 2px solid var(--crimson);
+}
+
+.result-card.r1 {
+  border-top: 2px solid var(--border-strong);
+}
+
+.result-card.consolation {
+  border-top: 2px solid var(--slate-loss);
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+}
+
+.result-row.win {
+  border-left: 3px solid var(--crimson);
+}
+
+.result-row.loss {
+  border-left: 3px solid var(--slate-loss);
+  opacity: 0.85;
+}
+
+.result-pts {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.result-row.win .result-pts {
+  color: var(--crimson);
+}
+
+.result-row.loss .result-pts {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.result-note {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.postseason-pill {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 3px;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-secondary);
+}
+
+.postseason-pill.champ {
+  background: rgba(234, 179, 8, 0.18);
+  color: #eab308;
+}
+
+.postseason-pill.semi {
+  background: var(--crimson-soft);
+  color: #ff6b68;
+}
+
+.postseason-pill.consolation {
+  background: rgba(56, 189, 248, 0.14);
+  color: #7dd3fc;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border-subtle);
@@ -1791,7 +1961,8 @@ select {
   .clinch-grid,
   .playoff-summary,
   .playoff-main-grid,
-  .playoff-byes-grid {
+  .playoff-byes-grid,
+  .champ-vs-grid {
     grid-template-columns: 1fr;
   }
 }

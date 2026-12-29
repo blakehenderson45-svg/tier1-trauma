@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:39:33.691689Z",
+  "generated_at": "2026-12-29T16:05:00Z",
   "next_dispatch_at": "2026-12-22T14:30:00Z",
   "league": {
     "id": "1398719645564796928",
@@ -13,192 +13,63 @@
     "sleeper_url": "https://sleeper.com/leagues/1398719645564796928"
   },
   "latest_week": 14,
-  "upcoming": {
-    "week": 15,
-    "theme": {
-      "id": "holiday-playoffs",
-      "motif": "flame",
-      "holiday": "Hanukkah & Playoff Opening",
-      "edition": "Holiday Playoff Intake",
-      "accent": "#3B82F6"
-    },
-    "matchups": [
-      {
-        "matchup_id": 3,
-        "priority": 1,
-        "stake": "Playoff Seeding Clash",
-        "favorite": "Bijan Mustard",
-        "edge": 1.4,
-        "blurb": "Heavyweight collision for Hanukkah & Playoff Opening: #2 Justin the Nix of time vs #4 Bijan Mustard. Loser drops valuable bye/seeding leverage.",
-        "team_a": {
-          "roster_id": 8,
-          "rank": 2,
-          "team_name": "Justin the Nix of time",
-          "manager": "JThompson77",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
-          "record": "10-4",
-          "streak": "W2",
-          "avg": 143.42
-        },
-        "team_b": {
-          "roster_id": 10,
-          "rank": 4,
-          "team_name": "Bijan Mustard",
-          "manager": "JonnyRockets3",
-          "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
-          "record": "9-5",
-          "streak": "W1",
-          "avg": 143.14
-        }
-      },
-      {
-        "matchup_id": 4,
-        "priority": 2,
-        "stake": "Bubble Survival",
-        "favorite": "Hebrew Hammer",
-        "edge": 0.81,
-        "blurb": "Life-support week for Underdog vikings: beating #3 Hebrew Hammer keeps the dream alive \u2014 losing sends them straight to Max PF math.",
-        "team_a": {
-          "roster_id": 6,
-          "rank": 3,
-          "team_name": "Hebrew Hammer",
-          "manager": "gamosse2",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
-          "record": "10-4",
-          "streak": "W3",
-          "avg": 137.48
-        },
-        "team_b": {
-          "roster_id": 7,
-          "rank": 7,
-          "team_name": "Underdog vikings",
-          "manager": "Minnesotavikings26",
-          "avatar": "https://sleepercdn.com/uploads/e2232037bae26fd475bf00ecb371c160.jpg",
-          "record": "7-7",
-          "streak": "W1",
-          "avg": 139.99
-        }
-      },
-      {
-        "matchup_id": 5,
-        "priority": 3,
-        "stake": "Trap Game / Massacre Watch",
-        "favorite": "Malone Wilson Flynn & Co",
-        "edge": 47.52,
-        "blurb": "Classic trap alert: #1 Malone Wilson Flynn & Co should handle #12 Located Dreams (3-11), which means an upset would break the group chat.",
-        "team_a": {
-          "roster_id": 2,
-          "rank": 1,
-          "team_name": "Malone Wilson Flynn & Co",
-          "manager": "tlaud52",
-          "avatar": "",
-          "record": "11-3",
-          "streak": "W6",
-          "avg": 149.36
-        },
-        "team_b": {
-          "roster_id": 3,
-          "rank": 12,
-          "team_name": "Located Dreams",
-          "manager": "jwilhelm",
-          "avatar": "https://sleepercdn.com/uploads/b76e823281de40aa863f3d14b8a32630.jpg",
-          "record": "3-11",
-          "streak": "L3",
-          "avg": 100.88
-        }
-      },
-      {
-        "matchup_id": 1,
-        "priority": 3,
-        "stake": "Trap Game / Massacre Watch",
-        "favorite": "CeeDee's Nutz",
-        "edge": 24.71,
-        "blurb": "Classic trap alert: #5 CeeDee's Nutz should handle #11 Eliquis Hurts (3-11), which means an upset would break the group chat.",
-        "team_a": {
-          "roster_id": 11,
-          "rank": 5,
-          "team_name": "CeeDee's Nutz",
-          "manager": "FockerRN",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-          "record": "8-6",
-          "streak": "L1",
-          "avg": 138.16
-        },
-        "team_b": {
-          "roster_id": 12,
-          "rank": 11,
-          "team_name": "Eliquis Hurts",
-          "manager": "aaalexia",
-          "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
-          "record": "3-11",
-          "streak": "L1",
-          "avg": 106.12
-        }
-      },
-      {
-        "matchup_id": 6,
-        "priority": 4,
-        "stake": "Spoiler Alert",
-        "favorite": "Glock Purdy & Mac-10",
-        "edge": 41.51,
-        "blurb": "No-excuses spot for Glock Purdy & Mac-10 against BTFU. Glock Purdy & Mac-10 enters with a +41.5 form edge over BTFU.",
-        "team_a": {
-          "roster_id": 4,
-          "rank": 6,
-          "team_name": "Glock Purdy & Mac-10",
-          "manager": "coop4157",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
-          "record": "8-6",
-          "streak": "L2",
-          "avg": 132.43
-        },
-        "team_b": {
-          "roster_id": 1,
-          "rank": 9,
-          "team_name": "BTFU",
-          "manager": "EDRN45",
-          "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
-          "record": "4-10",
-          "streak": "L1",
-          "avg": 102.51
-        }
-      },
-      {
-        "matchup_id": 2,
-        "priority": 4,
-        "stake": "Spoiler Alert",
-        "favorite": "AHHHLLL",
-        "edge": 28.02,
-        "blurb": "No-excuses spot for AHHHLLL against Maye's Way. AHHHLLL enters with a +28.0 form edge over Maye's Way.",
-        "team_a": {
-          "roster_id": 5,
-          "rank": 8,
-          "team_name": "AHHHLLL",
-          "manager": "AHHHLLL",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/578c6b253dd7b4bab45382e1af102204",
-          "record": "7-7",
-          "streak": "W1",
-          "avg": 119.51
-        },
-        "team_b": {
-          "roster_id": 9,
-          "rank": 10,
-          "team_name": "Maye's Way",
-          "manager": "RealSlimBrady9",
-          "avatar": "https://sleepercdn.com/uploads/6e29dde3f68268128e5be43549ccd086.jpg",
-          "record": "4-10",
-          "streak": "L8",
-          "avg": 97.47
-        }
-      }
-    ]
-  },
+  "upcoming": null,
   "clinching_scenarios": null,
   "playoff_stage": {
-    "round_week": 15,
-    "semis_week": 16,
-    "finals_week": 17,
-    "reseed": true,
+    "mode": "championship_week",
+    "dispatch_date": "Dec 29, 2026",
+    "championship_week": 17,
+    "champion_declared": false,
+    "theme": {
+      "id": "new-years-championship",
+      "motif": "trophy",
+      "holiday": "New Year's Championship Week",
+      "edition": "Championship Week 17",
+      "accent": "#EAB308",
+      "accent_soft": "rgba(234, 179, 8, 0.16)",
+      "tagline": "Two rounds of playoff carnage are final \u2014 #1 Malone Wilson Flynn & Co vs #3 Hebrew Hammerin for the 2026 title in Week 17. No champion yet."
+    },
+    "hero": {
+      "headline": "Tier 1 Trauma: Championship Week",
+      "deck": "#1 Malone Wilson Flynn & Co (174.98) and #3 Hebrew Hammerin (140.54) survived the Week 16 Semifinals to set up the Week 17 Championship showdown \u2014 no champion yet. In consolation play, BTFU finished 6-8 (9th) after falling 85.58\u2013120.86 to Eliquis Hurts.",
+      "vitals": [
+        {
+          "label": "Week 17 Championship",
+          "value": "#1 vs #3",
+          "sub": "Malone vs Hebrew Hammerin \u00b7 No Champion Yet",
+          "cls": "holiday"
+        },
+        {
+          "label": "Semifinal High (W16)",
+          "value": "174.98",
+          "sub": "Malone Wilson Flynn & Co (+41.26)",
+          "cls": "crimson"
+        },
+        {
+          "label": "Round 1 High (W15)",
+          "value": "185.92",
+          "sub": "CeeDee's Nutz (+53.56)",
+          "cls": ""
+        },
+        {
+          "label": "Reg. Season Scoring Champ",
+          "value": "2,091.02",
+          "sub": "Malone Wilson Flynn & Co (11-3)",
+          "cls": ""
+        }
+      ]
+    },
+    "ward_report": {
+      "big_num": "W17",
+      "big_caption": "Championship Week is set: #1 Malone Wilson Flynn & Co vs #3 Hebrew Hammerin. No champion has been crowned yet.",
+      "headline": "Two Rounds Down, One Title Match Left in the Trauma Ward",
+      "paragraphs": [
+        "Round 1 (Week 15) opened with twin blowouts while #1 Malone Wilson Flynn & Co and #2 Justin the Nix of time rested on First-Round Byes: #5 CeeDee's Nutz detonated for 185.92 to eliminate #4 Bijan Mustard (132.36), and #3 Hebrew Hammerin rolled past #6 Glock Purdy & Mac-10 162.76\u2013112.88.",
+        "In the Week 16 Semifinals, #1 Malone Wilson Flynn & Co came off the bye firing, putting up 174.98 to end #5 CeeDee's Nutz's run (133.72). On the other side of the bracket, #3 Hebrew Hammerin stayed hot and knocked off #2 Justin the Nix of time 140.54\u2013122.54 to punch their ticket to the Week 17 Championship.",
+        "Elsewhere in consolation play, BTFU (@EDRN45) wrapped up the season at 6-8 in 9th place after a 85.58\u2013120.86 loss to Eliquis Hurts. Now all eyes turn to Week 17: Malone vs Hebrew Hammerin for the 2026 Tier 1 Dynasty crown \u2014 no champion yet."
+      ]
+    },
+    "chat_blurb": "\ud83c\udfc6 TIER 1 TRAUMA \u2014 CHAMPIONSHIP WEEK 17 (NO CHAMPION YET) \ud83c\udfc6\n\u2694\ufe0f Finals: #1 Malone Wilson Flynn & Co vs #3 Hebrew Hammerin\n\ud83d\udd25 Semis (W16): Malone 174.98 def. CeeDee's Nutz 133.72 | Hebrew Hammerin 140.54 def. Justin 122.54\n\ud83d\udca5 Round 1 (W15): CeeDee's Nutz 185.92 def. Bijan 132.36 | Hebrew Hammerin 162.76 def. Glock 112.88\n\ud83e\ude7a Consolation: Eliquis Hurts 120.86 def. BTFU 85.58 (BTFU finishes 6-8, 9th)",
     "scoring_champion": {
       "roster_id": 2,
       "team_name": "Malone Wilson Flynn & Co",
@@ -210,94 +81,224 @@
       "ppg": 149.36,
       "max_pf": 2410.72
     },
-    "byes": [
-      {
-        "seed": 1,
+    "championship": {
+      "label": "Week 17 Championship \u00b7 Finals",
+      "status_badge": "Upcoming \u00b7 No Champion Yet",
+      "team_a": {
         "roster_id": 2,
+        "seed": 1,
         "team_name": "Malone Wilson Flynn & Co",
         "manager": "tlaud52",
         "avatar": "",
-        "record": "11-3",
-        "streak": "W6",
+        "reg_record": "11-3",
         "pf": 2091.02,
         "max_pf": 2410.72,
-        "note": "Awaits lowest remaining Round 1 winner in Week 16 (Re-seed)."
+        "path": "Round 1 Bye \u2192 Semis: 174.98 def. CeeDee's Nutz (133.72)"
       },
-      {
-        "seed": 2,
+      "team_b": {
+        "roster_id": 6,
+        "seed": 3,
+        "team_name": "Hebrew Hammerin",
+        "manager": "gamosse2",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+        "reg_record": "10-4",
+        "pf": 1924.78,
+        "max_pf": 2201.96,
+        "path": "Round 1: 162.76 def. Glock (112.88) \u2192 Semis: 140.54 def. Justin (122.54)"
+      },
+      "storyline": "The #1 seed and regular-season scoring champion meets the red-hot #3 seed in Week 17. Both squads cleared 140+ in the Semifinals \u2014 title is on the line, no champion yet."
+    },
+    "third_place": {
+      "label": "Week 17 \u00b7 3rd Place Matchup",
+      "status_badge": "Upcoming \u00b7 Semifinal Losers",
+      "team_a": {
         "roster_id": 8,
+        "seed": 2,
         "team_name": "Justin the Nix of time",
         "manager": "JThompson77",
         "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
-        "record": "10-4",
-        "streak": "W2",
+        "reg_record": "10-4",
         "pf": 2007.9,
         "max_pf": 2416.9,
-        "note": "Awaits highest remaining Round 1 winner in Week 16 (Re-seed)."
+        "path": "Round 1 Bye \u2192 Lost Semis 122.54\u2013140.54 to Hebrew Hammerin"
+      },
+      "team_b": {
+        "roster_id": 11,
+        "seed": 5,
+        "team_name": "CeeDee's Nutz",
+        "manager": "FockerRN",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+        "reg_record": "8-6",
+        "pf": 1934.28,
+        "max_pf": 2164.9,
+        "path": "Round 1: 185.92 def. Bijan (132.36) \u2192 Lost Semis 133.72\u2013174.98 to Malone"
+      }
+    },
+    "semifinals": [
+      {
+        "label": "Semifinal 1 \u00b7 Week 16 Final",
+        "margin": 41.26,
+        "winner": {
+          "roster_id": 2,
+          "seed": 1,
+          "team_name": "Malone Wilson Flynn & Co",
+          "manager": "tlaud52",
+          "avatar": "",
+          "reg_record": "11-3",
+          "pf": 2091.02,
+          "max_pf": 2410.72,
+          "points": 174.98
+        },
+        "loser": {
+          "roster_id": 11,
+          "seed": 5,
+          "team_name": "CeeDee's Nutz",
+          "manager": "FockerRN",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
+          "reg_record": "8-6",
+          "pf": 1934.28,
+          "max_pf": 2164.9,
+          "points": 133.72
+        },
+        "note": "Coming off the #1 bye, Malone Wilson Flynn & Co posted 174.98 to end CeeDee's Nutz's run by 41.26 pts."
+      },
+      {
+        "label": "Semifinal 2 \u00b7 Week 16 Final",
+        "margin": 18.0,
+        "winner": {
+          "roster_id": 6,
+          "seed": 3,
+          "team_name": "Hebrew Hammerin",
+          "manager": "gamosse2",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+          "reg_record": "10-4",
+          "pf": 1924.78,
+          "max_pf": 2201.96,
+          "points": 140.54
+        },
+        "loser": {
+          "roster_id": 8,
+          "seed": 2,
+          "team_name": "Justin the Nix of time",
+          "manager": "JThompson77",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+          "reg_record": "10-4",
+          "pf": 2007.9,
+          "max_pf": 2416.9,
+          "points": 122.54
+        },
+        "note": "Hebrew Hammerin upset the #2 seed off the bye, pulling away by 18.00 pts to reach the Week 17 Championship."
       }
     ],
     "round1": [
       {
-        "matchup_id": 1,
-        "label": "Round 1 \u00b7 #4 vs #5",
-        "is_upset_projected": true,
-        "projected_margin": 21.87,
-        "projected_score_line": "158.26 \u2013 136.39",
-        "storyline": "Upset alert on the main stage: #5 CeeDee's Nutz opens as a +21.87-point favorite over #4 Bijan Mustard (2,003.98 PF).",
-        "projected_winner": {
-          "seed": 5,
+        "label": "Round 1 \u00b7 Week 15 Final (#5 over #4)",
+        "margin": 53.56,
+        "winner": {
           "roster_id": 11,
+          "seed": 5,
           "team_name": "CeeDee's Nutz",
           "manager": "FockerRN",
           "avatar": "https://sleepercdn.com/avatars/thumbs/7572250c2fb084c434fed0e82229e183",
-          "record": "8-6",
-          "streak": "L1",
+          "reg_record": "8-6",
           "pf": 1934.28,
-          "projected_points": 158.26
+          "max_pf": 2164.9,
+          "points": 185.92
         },
-        "projected_loser": {
-          "seed": 4,
+        "loser": {
           "roster_id": 10,
+          "seed": 4,
           "team_name": "Bijan Mustard",
           "manager": "JonnyRockets3",
           "avatar": "https://sleepercdn.com/uploads/17b145753dbc53f0957729bb1e1af443.jpg",
-          "record": "9-5",
-          "streak": "W1",
+          "reg_record": "9-5",
           "pf": 2003.98,
-          "projected_points": 136.39
-        }
+          "max_pf": 2395.02,
+          "points": 132.36
+        },
+        "note": "CeeDee's Nutz erupted for 185.92 to overwhelm #4 Bijan Mustard by 53.56 pts."
       },
       {
-        "matchup_id": 2,
-        "label": "Round 1 \u00b7 #3 vs #6",
-        "is_upset_projected": true,
-        "projected_margin": 0.43,
-        "projected_score_line": "144.34 \u2013 143.91",
-        "storyline": "Coin-flip thriller: #6 Glock Purdy & Mac-10 is projected to edge #3 Hebrew Hammer by just 0.43 points. One TD swings the entire bracket.",
-        "projected_winner": {
-          "seed": 6,
+        "label": "Round 1 \u00b7 Week 15 Final (#3 over #6)",
+        "margin": 49.88,
+        "winner": {
+          "roster_id": 6,
+          "seed": 3,
+          "team_name": "Hebrew Hammerin",
+          "manager": "gamosse2",
+          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
+          "reg_record": "10-4",
+          "pf": 1924.78,
+          "max_pf": 2201.96,
+          "points": 162.76
+        },
+        "loser": {
           "roster_id": 4,
+          "seed": 6,
           "team_name": "Glock Purdy & Mac-10",
           "manager": "coop4157",
           "avatar": "https://sleepercdn.com/avatars/thumbs/a6d6093d0b6f06186303c2383b4e8963",
-          "record": "8-6",
-          "streak": "L2",
+          "reg_record": "8-6",
           "pf": 1853.98,
-          "projected_points": 144.34
+          "max_pf": 2283.06,
+          "points": 112.88
         },
-        "projected_loser": {
-          "seed": 3,
-          "roster_id": 6,
-          "team_name": "Hebrew Hammer",
-          "manager": "gamosse2",
-          "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
-          "record": "10-4",
-          "streak": "W3",
-          "pf": 1924.78,
-          "projected_points": 143.91
-        }
+        "note": "Hebrew Hammerin cruised past #6 Glock Purdy & Mac-10 by 49.88 pts."
       }
-    ]
+    ],
+    "byes": [
+      {
+        "roster_id": 2,
+        "seed": 1,
+        "team_name": "Malone Wilson Flynn & Co",
+        "manager": "tlaud52",
+        "avatar": "",
+        "reg_record": "11-3",
+        "pf": 2091.02,
+        "max_pf": 2410.72,
+        "note": "Earned #1 Seed First-Round Bye in Week 15 \u2192 Advanced to Championship."
+      },
+      {
+        "roster_id": 8,
+        "seed": 2,
+        "team_name": "Justin the Nix of time",
+        "manager": "JThompson77",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/ba83b50228cabdc8223b675bfad53aa9",
+        "reg_record": "10-4",
+        "pf": 2007.9,
+        "max_pf": 2416.9,
+        "note": "Earned #2 Seed First-Round Bye in Week 15 \u2192 Fell in Semifinals."
+      }
+    ],
+    "consolation": {
+      "label": "Consolation Final Result \u00b7 Verified",
+      "winner": {
+        "roster_id": 12,
+        "seed": 11,
+        "team_name": "Eliquis Hurts",
+        "manager": "aaalexia",
+        "avatar": "https://sleepercdn.com/images/v4/avatars/avatar_default_mint.webp",
+        "reg_record": "3-11",
+        "pf": 1485.72,
+        "max_pf": 1874.62,
+        "points": 120.86
+      },
+      "loser": {
+        "roster_id": 1,
+        "seed": 9,
+        "team_name": "BTFU",
+        "manager": "EDRN45",
+        "avatar": "https://sleepercdn.com/uploads/c156013da578232f9f31b98e72efa3dd",
+        "reg_record": "4-10",
+        "pf": 1435.18,
+        "max_pf": 1872.9,
+        "points": 85.58,
+        "final_record": "6-8",
+        "final_place": "9th"
+      },
+      "margin": 35.28,
+      "note": "Eliquis Hurts defeated BTFU (@EDRN45) 120.86\u201385.58. BTFU finished the season 6-8 in 9th place."
+    }
   },
   "draft_order": [
     {
@@ -327,7 +328,7 @@
       "roster_id": 1,
       "team_name": "BTFU",
       "manager": "EDRN45",
-      "record": "4-10",
+      "record": "6-8 (9th)",
       "max_pf": 1872.9,
       "basis": "LOCKED \u00b7 3rd-Lowest Max PF",
       "lottery": true,
@@ -367,68 +368,68 @@
       "locked": true
     },
     {
-      "pick": "1.07",
+      "pick": "1.07\u20131.08",
       "roster_id": 4,
       "team_name": "Glock Purdy & Mac-10",
       "manager": "coop4157",
       "record": "8-6",
       "max_pf": 2283.06,
-      "basis": "TBD \u00b7 #6 Seed (Subject to Playoff Finish)",
+      "basis": "Eliminated in Round 1 (5th/6th Place Finish)",
       "lottery": false,
       "locked": false
     },
     {
-      "pick": "1.08",
-      "roster_id": 11,
-      "team_name": "CeeDee's Nutz",
-      "manager": "FockerRN",
-      "record": "8-6",
-      "max_pf": 2164.9,
-      "basis": "TBD \u00b7 #5 Seed (Subject to Playoff Finish)",
-      "lottery": false,
-      "locked": false
-    },
-    {
-      "pick": "1.09",
+      "pick": "1.07\u20131.08",
       "roster_id": 10,
       "team_name": "Bijan Mustard",
       "manager": "JonnyRockets3",
       "record": "9-5",
       "max_pf": 2395.02,
-      "basis": "TBD \u00b7 #4 Seed (Subject to Playoff Finish)",
+      "basis": "Eliminated in Round 1 (5th/6th Place Finish)",
       "lottery": false,
       "locked": false
     },
     {
-      "pick": "1.10",
-      "roster_id": 6,
-      "team_name": "Hebrew Hammer",
-      "manager": "gamosse2",
-      "record": "10-4",
-      "max_pf": 2201.96,
-      "basis": "TBD \u00b7 #3 Seed (Subject to Playoff Finish)",
+      "pick": "1.09\u20131.10",
+      "roster_id": 11,
+      "team_name": "CeeDee's Nutz",
+      "manager": "FockerRN",
+      "record": "8-6",
+      "max_pf": 2164.9,
+      "basis": "Eliminated in Semifinals (3rd/4th Place Game)",
       "lottery": false,
       "locked": false
     },
     {
-      "pick": "1.11",
+      "pick": "1.09\u20131.10",
       "roster_id": 8,
       "team_name": "Justin the Nix of time",
       "manager": "JThompson77",
       "record": "10-4",
       "max_pf": 2416.9,
-      "basis": "TBD \u00b7 #2 Seed (Subject to Playoff Finish)",
+      "basis": "Eliminated in Semifinals (3rd/4th Place Game)",
       "lottery": false,
       "locked": false
     },
     {
-      "pick": "1.12",
+      "pick": "1.11\u20131.12",
+      "roster_id": 6,
+      "team_name": "Hebrew Hammerin",
+      "manager": "gamosse2",
+      "record": "10-4",
+      "max_pf": 2201.96,
+      "basis": "Week 17 Championship (Champion = 1.12, Runner-Up = 1.11)",
+      "lottery": false,
+      "locked": false
+    },
+    {
+      "pick": "1.11\u20131.12",
       "roster_id": 2,
       "team_name": "Malone Wilson Flynn & Co",
       "manager": "tlaud52",
       "record": "11-3",
       "max_pf": 2410.72,
-      "basis": "TBD \u00b7 #1 Seed (Subject to Playoff Finish)",
+      "basis": "Week 17 Championship (Champion = 1.12, Runner-Up = 1.11)",
       "lottery": false,
       "locked": false
     }
@@ -601,7 +602,7 @@
     {
       "roster_id": 6,
       "rank": 3,
-      "team_name": "Hebrew Hammer",
+      "team_name": "Hebrew Hammerin",
       "manager": "gamosse2",
       "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
       "record": "10-4",
@@ -18642,7 +18643,9 @@
           "all_play": "104-50",
           "all_play_pct": 67.53,
           "luck_delta": 11.04,
-          "rank": 1
+          "rank": 1,
+          "postseason_status": "Week 17 Championship",
+          "postseason_cls": "champ"
         },
         {
           "roster_id": 8,
@@ -18660,11 +18663,13 @@
           "all_play": "108-46",
           "all_play_pct": 70.13,
           "luck_delta": 1.3,
-          "rank": 2
+          "rank": 2,
+          "postseason_status": "Semifinalist \u00b7 3rd Place Game",
+          "postseason_cls": "semi"
         },
         {
           "roster_id": 6,
-          "team_name": "Hebrew Hammer",
+          "team_name": "Hebrew Hammerin",
           "manager": "gamosse2",
           "avatar": "https://sleepercdn.com/avatars/thumbs/d51f7080b674659c7baacd581b271529",
           "wins": 10,
@@ -18678,7 +18683,9 @@
           "all_play": "99-55",
           "all_play_pct": 64.29,
           "luck_delta": 7.14,
-          "rank": 3
+          "rank": 3,
+          "postseason_status": "Week 17 Championship",
+          "postseason_cls": "champ"
         },
         {
           "roster_id": 10,
@@ -18696,7 +18703,9 @@
           "all_play": "109-45",
           "all_play_pct": 70.78,
           "luck_delta": -6.49,
-          "rank": 4
+          "rank": 4,
+          "postseason_status": "Eliminated \u00b7 Round 1 (Week 15)",
+          "postseason_cls": "elim"
         },
         {
           "roster_id": 11,
@@ -18714,7 +18723,9 @@
           "all_play": "107-47",
           "all_play_pct": 69.48,
           "luck_delta": -12.34,
-          "rank": 5
+          "rank": 5,
+          "postseason_status": "Semifinalist \u00b7 3rd Place Game",
+          "postseason_cls": "semi"
         },
         {
           "roster_id": 4,
@@ -18732,7 +18743,9 @@
           "all_play": "90-64",
           "all_play_pct": 58.44,
           "luck_delta": -1.3,
-          "rank": 6
+          "rank": 6,
+          "postseason_status": "Eliminated \u00b7 Round 1 (Week 15)",
+          "postseason_cls": "elim"
         },
         {
           "roster_id": 7,
@@ -18750,7 +18763,9 @@
           "all_play": "95-59",
           "all_play_pct": 61.69,
           "luck_delta": -11.69,
-          "rank": 7
+          "rank": 7,
+          "postseason_status": "Non-Playoff \u00b7 1.06 Locked",
+          "postseason_cls": "lottery"
         },
         {
           "roster_id": 5,
@@ -18768,7 +18783,9 @@
           "all_play": "70-84",
           "all_play_pct": 45.45,
           "luck_delta": 4.55,
-          "rank": 8
+          "rank": 8,
+          "postseason_status": "Non-Playoff \u00b7 1.05 Locked",
+          "postseason_cls": "lottery"
         },
         {
           "roster_id": 1,
@@ -18786,7 +18803,9 @@
           "all_play": "35-119",
           "all_play_pct": 22.73,
           "luck_delta": 5.84,
-          "rank": 9
+          "rank": 9,
+          "postseason_status": "Final: 9th \u00b7 6-8 (Lost 85.58\u2013120.86)",
+          "postseason_cls": "consolation"
         },
         {
           "roster_id": 9,
@@ -18804,7 +18823,9 @@
           "all_play": "30-124",
           "all_play_pct": 19.48,
           "luck_delta": 9.09,
-          "rank": 10
+          "rank": 10,
+          "postseason_status": "Non-Playoff \u00b7 1.02 Locked",
+          "postseason_cls": "lottery"
         },
         {
           "roster_id": 12,
@@ -18822,7 +18843,9 @@
           "all_play": "39-115",
           "all_play_pct": 25.32,
           "luck_delta": -3.89,
-          "rank": 11
+          "rank": 11,
+          "postseason_status": "Beat BTFU 120.86\u201385.58 \u00b7 1.04 Locked",
+          "postseason_cls": "consolation"
         },
         {
           "roster_id": 3,
@@ -18840,7 +18863,9 @@
           "all_play": "38-116",
           "all_play_pct": 24.68,
           "luck_delta": -3.25,
-          "rank": 12
+          "rank": 12,
+          "postseason_status": "Non-Playoff \u00b7 1.01 Locked",
+          "postseason_cls": "lottery"
         }
       ],
       "playoff_picture": [
@@ -18852,7 +18877,7 @@
           "record": "11-3",
           "streak": "W6",
           "pf": 2091.02,
-          "status": "First-Round Bye",
+          "status": "Week 17 Championship (No Champion Yet)",
           "in_playoffs": true
         },
         {
@@ -18863,18 +18888,18 @@
           "record": "10-4",
           "streak": "W2",
           "pf": 2007.9,
-          "status": "First-Round Bye",
+          "status": "Eliminated in Semifinals (Week 16)",
           "in_playoffs": true
         },
         {
           "seed": 3,
           "roster_id": 6,
-          "team_name": "Hebrew Hammer",
+          "team_name": "Hebrew Hammerin",
           "manager": "gamosse2",
           "record": "10-4",
           "streak": "W3",
           "pf": 1924.78,
-          "status": "Playoff Field",
+          "status": "Week 17 Championship (No Champion Yet)",
           "in_playoffs": true
         },
         {
@@ -18885,7 +18910,7 @@
           "record": "9-5",
           "streak": "W1",
           "pf": 2003.98,
-          "status": "Playoff Field",
+          "status": "Eliminated in Round 1 (Week 15)",
           "in_playoffs": true
         },
         {
@@ -18896,7 +18921,7 @@
           "record": "8-6",
           "streak": "L1",
           "pf": 1934.28,
-          "status": "Playoff Field",
+          "status": "Eliminated in Semifinals (Week 16)",
           "in_playoffs": true
         },
         {
@@ -18907,7 +18932,7 @@
           "record": "8-6",
           "streak": "L2",
           "pf": 1853.98,
-          "status": "Last Team In",
+          "status": "Eliminated in Round 1 (Week 15)",
           "in_playoffs": true
         },
         {
@@ -18918,7 +18943,7 @@
           "record": "7-7",
           "streak": "W1",
           "pf": 1959.9,
-          "status": "First Team Out (Bubble)",
+          "status": "Non-Playoff \u00b7 1.06 Locked",
           "in_playoffs": false
         },
         {
@@ -18929,7 +18954,7 @@
           "record": "7-7",
           "streak": "W1",
           "pf": 1673.14,
-          "status": "Eliminated (1 GB)",
+          "status": "Non-Playoff \u00b7 1.05 Locked",
           "in_playoffs": false
         }
       ]

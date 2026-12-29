@@ -62,25 +62,36 @@
     root.style.setProperty("--holiday-accent-soft", weekObj.theme.accent_soft || "rgba(217, 130, 43, 0.16)");
   }
 
+  function isChampionshipMode() {
+    return state.selectedWeek === "playoffs" && state.data.playoff_stage && state.data.playoff_stage.mode === "championship_week";
+  }
+
   function renderWeekSelector() {
     const sel = document.getElementById("week-select");
     const prevBtn = document.getElementById("prev-week-btn");
     const nextBtn = document.getElementById("next-week-btn");
     const weeks = state.data.weeks;
+    const hasChampMode = state.data.playoff_stage && state.data.playoff_stage.mode === "championship_week";
 
-    sel.innerHTML = weeks
-      .slice()
-      .reverse()
-      .map(
-        (w) =>
-          `<option value="${w.week}" ${w.week === state.selectedWeek ? "selected" : ""}>Week ${w.week} · ${escapeHtml(w.theme.holiday)}</option>`
-      )
-      .join("");
+    const champOpt = hasChampMode
+      ? `<option value="playoffs" ${state.selectedWeek === "playoffs" ? "selected" : ""}>Playoffs &amp; Championship (W17)</option>`
+      : "";
+
+    sel.innerHTML =
+      champOpt +
+      weeks
+        .slice()
+        .reverse()
+        .map(
+          (w) =>
+            `<option value="${w.week}" ${w.week === state.selectedWeek ? "selected" : ""}>Week ${w.week} · ${escapeHtml(w.theme.holiday)}</option>`
+        )
+        .join("");
 
     const minW = weeks[0].week;
     const maxW = weeks[weeks.length - 1].week;
-    prevBtn.disabled = state.selectedWeek <= minW;
-    nextBtn.disabled = state.selectedWeek >= maxW;
+    prevBtn.disabled = state.selectedWeek !== "playoffs" && state.selectedWeek <= minW;
+    nextBtn.disabled = hasChampMode ? state.selectedWeek === "playoffs" : state.selectedWeek >= maxW;
   }
 
   function motifSvg(motif) {
@@ -104,6 +115,41 @@
   }
 
   function renderHeroAndWard(weekObj) {
+    const fraudEl = document.getElementById("fraud-strip");
+    if (isChampionshipMode()) {
+      const ps = state.data.playoff_stage;
+      document.getElementById("hero-holiday-tag").innerHTML = `${motifSvg(ps.theme.motif)}${escapeHtml(ps.theme.holiday)}`;
+      document.getElementById("hero-date-label").textContent = `Championship Week ${ps.championship_week} · ${ps.dispatch_date}`;
+      document.getElementById("hero-headline").textContent = ps.hero.headline;
+      document.getElementById("hero-deck").textContent = ps.hero.deck;
+
+      document.getElementById("vitals-grid").innerHTML = ps.hero.vitals
+        .map(
+          (v) => `
+          <div class="vital-card">
+            <div class="vital-label">${escapeHtml(v.label)}</div>
+            <div class="vital-value ${escapeHtml(v.cls)}">${escapeHtml(v.value)}</div>
+            <div class="vital-sub">${escapeHtml(v.sub)}</div>
+          </div>
+        `
+        )
+        .join("");
+
+      document.getElementById("ward-high-num").textContent = ps.ward_report.big_num;
+      document.getElementById("ward-high-caption").textContent = ps.ward_report.big_caption;
+      document.getElementById("ward-headline").textContent = ps.ward_report.headline;
+      document.getElementById("ward-paragraphs").innerHTML = ps.ward_report.paragraphs
+        .map((p) => `<p>${escapeHtml(p)}</p>`)
+        .join("");
+      document.getElementById("ward-tagline").textContent = `// ${ps.theme.tagline}`;
+      if (fraudEl) {
+        fraudEl.innerHTML = "";
+        fraudEl.style.display = "none";
+      }
+      return;
+    }
+
+    if (fraudEl) fraudEl.style.display = "";
     document.getElementById("hero-holiday-tag").innerHTML = `${motifSvg(weekObj.theme.motif)}${escapeHtml(weekObj.theme.holiday)} Edition`;
     document.getElementById("hero-date-label").textContent = `Week ${weekObj.week} · ${weekObj.dispatch_date}`;
     document.getElementById("hero-headline").textContent = weekObj.headline;
@@ -143,7 +189,6 @@
       .join("");
     document.getElementById("ward-tagline").textContent = `// ${weekObj.theme.tagline}`;
 
-    const fraudEl = document.getElementById("fraud-strip");
     if (fraudEl && weekObj.fraud_watch) {
       const f = weekObj.fraud_watch.fraud;
       const v = weekObj.fraud_watch.victim;
@@ -330,6 +375,9 @@
           isFinalReg && r.roster_id === maxPfLeaderId
             ? '<span class="scoring-champ-tag">Scoring Champ</span>'
             : "";
+        const psLabel = r.postseason_status
+          ? `<span class="postseason-pill ${escapeHtml(r.postseason_cls || "")}">${escapeHtml(r.postseason_status)}</span>`
+          : "—";
         return `
           <tr class="${isCutline ? "cutline-row" : ""}">
             <td class="rank-num">${r.rank}</td>
@@ -345,6 +393,7 @@
             <td class="num">${r.max_pf !== null ? fmt(r.max_pf) : "—"}</td>
             <td class="num">${fmt(r.pa)}</td>
             <td class="num">${escapeHtml(r.all_play)} <small style="color:var(--text-muted)">(${fmt(r.all_play_pct, 0)}%)</small></td>
+            <td>${psLabel}</td>
           </tr>
         `;
       })
@@ -359,7 +408,26 @@
     const playoffCut = state.data.league.playoff_teams || 6;
     const pp = weekObj.playoff_picture || [];
     const summaryEl = document.getElementById("playoff-summary");
-    if (summaryEl && pp.length >= playoffCut + 1) {
+    if (summaryEl && isChampionshipMode() && state.data.playoff_stage) {
+      const ps = state.data.playoff_stage;
+      summaryEl.innerHTML = `
+        <div class="playoff-pill">
+          <div class="playoff-pill-label">Week 17 Finalists</div>
+          <div class="playoff-pill-team">#1 ${escapeHtml(ps.championship.team_a.team_name)} · #3 ${escapeHtml(ps.championship.team_b.team_name)}</div>
+          <div class="playoff-pill-meta">No Champion Yet</div>
+        </div>
+        <div class="playoff-pill">
+          <div class="playoff-pill-label">Semifinalists (3rd Place)</div>
+          <div class="playoff-pill-team">#2 ${escapeHtml(ps.third_place.team_a.team_name)} · #5 ${escapeHtml(ps.third_place.team_b.team_name)}</div>
+          <div class="playoff-pill-meta">Eliminated in Week 16</div>
+        </div>
+        <div class="playoff-pill bubble">
+          <div class="playoff-pill-label">Round 1 Exits</div>
+          <div class="playoff-pill-team">#4 Bijan Mustard · #6 Glock Purdy</div>
+          <div class="playoff-pill-meta">Eliminated in Week 15</div>
+        </div>
+      `;
+    } else if (summaryEl && pp.length >= playoffCut + 1) {
       const s1 = pp[0];
       const s2 = pp[1];
       const lastIn = pp[playoffCut - 1];
@@ -538,18 +606,37 @@
   }
 
   function renderCurrentWeek() {
-    const weekObj = getWeekObj(state.selectedWeek);
-    applyHolidayTheme(weekObj);
+    const champMode = isChampionshipMode();
+    const weekObj = champMode ? getWeekObj(state.data.latest_week) : getWeekObj(state.selectedWeek);
+
+    if (champMode) {
+      const root = document.documentElement;
+      root.style.setProperty("--holiday-accent", state.data.playoff_stage.theme.accent || "#EAB308");
+      root.style.setProperty("--holiday-accent-soft", state.data.playoff_stage.theme.accent_soft || "rgba(234, 179, 8, 0.16)");
+    } else {
+      applyHolidayTheme(weekObj);
+    }
+
     renderWeekSelector();
     renderHeroAndWard(weekObj);
-    renderAwards(weekObj);
-    renderMatchups(weekObj);
-    renderScoringBars(weekObj);
+
+    const regSections = ["awards", "scoreboard", "distribution"];
+    regSections.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = champMode ? "none" : "";
+    });
+
+    if (!champMode) {
+      renderAwards(weekObj);
+      renderMatchups(weekObj);
+      renderScoringBars(weekObj);
+    }
+
     renderStandings(weekObj);
     renderPlayoffsAndDraft(weekObj);
 
     const url = new URL(window.location.href);
-    url.searchParams.set("week", String(weekObj.week));
+    url.searchParams.set("week", champMode ? "playoffs" : String(weekObj.week));
     window.history.replaceState({}, "", url.toString());
   }
 
@@ -561,7 +648,7 @@
     function tick() {
       const diff = target - Date.now();
       if (diff <= 0) {
-        el.textContent = "LIVE SOON";
+        el.textContent = "WEEK 17";
         return;
       }
       const d = Math.floor(diff / 86400000);
@@ -585,7 +672,7 @@
     document.getElementById("preview-heading").textContent =
       `Week ${up.week} Preview · ${up.theme.edition}`;
     document.getElementById("preview-sub").textContent =
-      `Upcoming ${up.theme.holiday} matchups pulled live from Sleeper with playoff stakes and recent-form favorites.`;
+      `Upcoming ${up.theme.holiday} matchups with playoff stakes and recent-form favorites.`;
 
     const grid = document.getElementById("preview-grid");
     grid.innerHTML = up.matchups
@@ -624,14 +711,20 @@
   }
 
   function bindEvents() {
+    const hasChampMode = () => state.data.playoff_stage && state.data.playoff_stage.mode === "championship_week";
+
     document.getElementById("week-select").addEventListener("change", (e) => {
-      state.selectedWeek = Number(e.target.value);
+      state.selectedWeek = e.target.value === "playoffs" ? "playoffs" : Number(e.target.value);
       renderCurrentWeek();
     });
 
     document.getElementById("prev-week-btn").addEventListener("click", () => {
       const minW = state.data.weeks[0].week;
-      if (state.selectedWeek > minW) {
+      const maxW = state.data.weeks[state.data.weeks.length - 1].week;
+      if (state.selectedWeek === "playoffs") {
+        state.selectedWeek = maxW;
+        renderCurrentWeek();
+      } else if (state.selectedWeek > minW) {
         state.selectedWeek -= 1;
         renderCurrentWeek();
       }
@@ -639,8 +732,12 @@
 
     document.getElementById("next-week-btn").addEventListener("click", () => {
       const maxW = state.data.weeks[state.data.weeks.length - 1].week;
+      if (state.selectedWeek === "playoffs") return;
       if (state.selectedWeek < maxW) {
         state.selectedWeek += 1;
+        renderCurrentWeek();
+      } else if (hasChampMode()) {
+        state.selectedWeek = "playoffs";
         renderCurrentWeek();
       }
     });
@@ -648,8 +745,9 @@
     const copyBtn = document.getElementById("copy-blurb-btn");
     if (copyBtn) {
       copyBtn.addEventListener("click", async () => {
-        const weekObj = getWeekObj(state.selectedWeek);
-        const text = weekObj.chat_blurb || `${weekObj.headline} — ${window.location.href}`;
+        const text = isChampionshipMode()
+          ? state.data.playoff_stage.chat_blurb
+          : (getWeekObj(state.selectedWeek).chat_blurb || `${getWeekObj(state.selectedWeek).headline} — ${window.location.href}`);
         try {
           await navigator.clipboard.writeText(text);
         } catch {
@@ -680,7 +778,7 @@
           state.sortKey = key;
           state.sortDir = key === "rank" || key === "team_name" ? "asc" : "desc";
         }
-        renderStandings(getWeekObj(state.selectedWeek));
+        renderStandings(isChampionshipMode() ? getWeekObj(state.data.latest_week) : getWeekObj(state.selectedWeek));
       });
     });
   }
@@ -736,28 +834,186 @@
   function renderPlayoffStage() {
     const section = document.getElementById("playoffs-stage");
     const ps = state.data.playoff_stage;
-    if (!section || !ps || !ps.round1 || !ps.round1.length) {
+    if (!section || !ps || ps.mode !== "championship_week") {
       if (section) section.style.display = "none";
       return;
     }
 
     section.style.display = "block";
-    // Hide regular-season upcoming preview when Playoff Main Stage is active
     const prevSec = document.getElementById("preview");
     if (prevSec) prevSec.style.display = "none";
 
     document.getElementById("playoffs-stage-heading").textContent =
-      `Playoff Matchups Main Stage · Week ${ps.round_week} Round 1`;
+      `Week ${ps.championship_week} Championship & Playoff Bracket`;
     document.getElementById("playoffs-stage-sub").textContent =
-      `Official Round 1 elimination matchups with projected winners, losers, and final scores. Round 2 re-seeds in Week ${ps.semis_week} → Championship in Week ${ps.finals_week}.`;
+      "Verified Round 1 (Week 15) and Semifinal (Week 16) results. Championship Week 17 is upcoming — no champion yet.";
 
+    // 1. Championship Week 17 Spotlight
+    const ch = ps.championship;
+    document.getElementById("championship-spotlight").innerHTML = `
+      <article class="champ-matchup-card">
+        <div class="champ-matchup-top">
+          <span class="stage-round-label">${escapeHtml(ch.label)}</span>
+          <span class="champ-status-badge">${escapeHtml(ch.status_badge)}</span>
+        </div>
+        <div class="champ-vs-grid">
+          <div class="champ-side">
+            <div class="stage-team-left">
+              ${avatarHtml(ch.team_a.team_name, ch.team_a.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">#${ch.team_a.seed} ${escapeHtml(ch.team_a.team_name)}</div>
+                <div class="stage-team-sub">@${escapeHtml(ch.team_a.manager)} · ${escapeHtml(ch.team_a.reg_record)} Reg. Season · ${fmt(ch.team_a.pf)} PF</div>
+              </div>
+            </div>
+            <div class="champ-path-note">${escapeHtml(ch.team_a.path)}</div>
+          </div>
+          <div class="champ-vs-badge">VS</div>
+          <div class="champ-side">
+            <div class="stage-team-left">
+              ${avatarHtml(ch.team_b.team_name, ch.team_b.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">#${ch.team_b.seed} ${escapeHtml(ch.team_b.team_name)}</div>
+                <div class="stage-team-sub">@${escapeHtml(ch.team_b.manager)} · ${escapeHtml(ch.team_b.reg_record)} Reg. Season · ${fmt(ch.team_b.pf)} PF</div>
+              </div>
+            </div>
+            <div class="champ-path-note">${escapeHtml(ch.team_b.path)}</div>
+          </div>
+        </div>
+        <p class="champ-matchup-story">${escapeHtml(ch.storyline)}</p>
+      </article>
+    `;
+
+    // 2. Verified Semifinals (W16), Round 1 (W15), Byes, 3rd Place & Consolation
+    const renderFinalCard = (m, cls) => `
+      <article class="result-card ${cls}">
+        <div class="stage-top">
+          <span class="stage-round-label">${escapeHtml(m.label)}</span>
+          <span class="preview-fav">Margin: +${fmt(m.margin)}</span>
+        </div>
+        <div class="result-row win">
+          <div class="stage-team-left">
+            ${avatarHtml(m.winner.team_name, m.winner.avatar)}
+            <div style="min-width:0">
+              <div class="stage-team-name">#${m.winner.seed} ${escapeHtml(m.winner.team_name)}</div>
+              <div class="stage-team-sub">@${escapeHtml(m.winner.manager)} · Winner</div>
+            </div>
+          </div>
+          <span class="result-pts">${fmt(m.winner.points)}</span>
+        </div>
+        <div class="result-row loss">
+          <div class="stage-team-left">
+            ${avatarHtml(m.loser.team_name, m.loser.avatar)}
+            <div style="min-width:0">
+              <div class="stage-team-name">#${m.loser.seed} ${escapeHtml(m.loser.team_name)}</div>
+              <div class="stage-team-sub">@${escapeHtml(m.loser.manager)} · Eliminated</div>
+            </div>
+          </div>
+          <span class="result-pts">${fmt(m.loser.points)}</span>
+        </div>
+        <p class="result-note">${escapeHtml(m.note)}</p>
+      </article>
+    `;
+
+    const tp = ps.third_place;
+    const cons = ps.consolation;
+
+    document.getElementById("bracket-results").innerHTML = `
+      <div class="bracket-round-title">Semifinals · Week 16 Verified Finals</div>
+      <div class="playoff-main-grid">
+        ${ps.semifinals.map((m) => renderFinalCard(m, "semi")).join("")}
+      </div>
+
+      <div class="bracket-round-title">Round 1 · Week 15 Verified Finals &amp; First-Round Byes</div>
+      <div class="playoff-main-grid">
+        ${ps.round1.map((m) => renderFinalCard(m, "r1")).join("")}
+      </div>
+      <div class="playoff-byes-grid" style="margin-bottom:8px">
+        ${ps.byes
+          .map(
+            (b) => `
+          <div class="bye-card">
+            <div class="stage-team-left">
+              ${avatarHtml(b.team_name, b.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">#${b.seed} ${escapeHtml(b.team_name)}</div>
+                <div class="stage-team-sub">${escapeHtml(b.note)}</div>
+              </div>
+            </div>
+            <span class="bye-badge">Week 15 Bye</span>
+          </div>
+        `
+          )
+          .join("")}
+      </div>
+
+      <div class="bracket-round-title">3rd Place Matchup (Week 17) &amp; Verified Consolation Result</div>
+      <div class="playoff-main-grid">
+        <article class="result-card">
+          <div class="stage-top">
+            <span class="stage-round-label">${escapeHtml(tp.label)}</span>
+            <span class="stake-tag">${escapeHtml(tp.status_badge)}</span>
+          </div>
+          <div class="result-row">
+            <div class="stage-team-left">
+              ${avatarHtml(tp.team_a.team_name, tp.team_a.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">#${tp.team_a.seed} ${escapeHtml(tp.team_a.team_name)}</div>
+                <div class="stage-team-sub">${escapeHtml(tp.team_a.path)}</div>
+              </div>
+            </div>
+            <span class="preview-fav">W17 TBD</span>
+          </div>
+          <div class="result-row">
+            <div class="stage-team-left">
+              ${avatarHtml(tp.team_b.team_name, tp.team_b.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">#${tp.team_b.seed} ${escapeHtml(tp.team_b.team_name)}</div>
+                <div class="stage-team-sub">${escapeHtml(tp.team_b.path)}</div>
+              </div>
+            </div>
+            <span class="preview-fav">W17 TBD</span>
+          </div>
+          <p class="result-note">Semifinal losers meet in Week 17 to decide 3rd and 4th place (picks 1.09 and 1.10).</p>
+        </article>
+
+        <article class="result-card consolation">
+          <div class="stage-top">
+            <span class="stage-round-label">${escapeHtml(cons.label)}</span>
+            <span class="preview-fav">Margin: +${fmt(cons.margin)}</span>
+          </div>
+          <div class="result-row win">
+            <div class="stage-team-left">
+              ${avatarHtml(cons.winner.team_name, cons.winner.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">${escapeHtml(cons.winner.team_name)}</div>
+                <div class="stage-team-sub">@${escapeHtml(cons.winner.manager)} · Consolation Winner</div>
+              </div>
+            </div>
+            <span class="result-pts">${fmt(cons.winner.points)}</span>
+          </div>
+          <div class="result-row loss">
+            <div class="stage-team-left">
+              ${avatarHtml(cons.loser.team_name, cons.loser.avatar)}
+              <div style="min-width:0">
+                <div class="stage-team-name">${escapeHtml(cons.loser.team_name)}</div>
+                <div class="stage-team-sub">@${escapeHtml(cons.loser.manager)} · Final: ${escapeHtml(cons.loser.final_record)} (${escapeHtml(cons.loser.final_place)})</div>
+              </div>
+            </div>
+            <span class="result-pts">${fmt(cons.loser.points)}</span>
+          </div>
+          <p class="result-note">${escapeHtml(cons.note)}</p>
+        </article>
+      </div>
+    `;
+
+    // 3. Regular Season Scoring Champion Banner
     const sc = ps.scoring_champion;
     if (sc) {
       document.getElementById("scoring-champ-banner").innerHTML = `
         <div>
           <div class="champ-kicker">2026 Regular Season Scoring Champion · #1 Overall Seed</div>
           <div class="champ-title">${escapeHtml(sc.team_name)}</div>
-          <div class="champ-sub">@${escapeHtml(sc.manager)} · Finished ${escapeHtml(sc.record)} (${escapeHtml(sc.streak)}) with a league-best ${fmt(sc.pf)} total points.</div>
+          <div class="champ-sub">@${escapeHtml(sc.manager)} · Finished ${escapeHtml(sc.record)} (${escapeHtml(sc.streak)}) with a league-best ${fmt(sc.pf)} total points across the 14-week regular season.</div>
         </div>
         <div class="champ-metrics">
           <div class="champ-metric"><span>Total PF</span><strong>${fmt(sc.pf)}</strong></div>
@@ -766,71 +1022,6 @@
         </div>
       `;
     }
-
-    document.getElementById("playoff-main-grid").innerHTML = ps.round1
-      .map((m) => {
-        const w = m.projected_winner;
-        const l = m.projected_loser;
-        return `
-          <article class="playoff-stage-card">
-            <div class="stage-top">
-              <span class="stage-round-label">${escapeHtml(m.label)}</span>
-              ${m.is_upset_projected ? '<span class="stage-upset-pill">Projected Upset</span>' : ""}
-            </div>
-            <div class="stage-team-row proj-win">
-              <div class="stage-team-left">
-                ${avatarHtml(w.team_name, w.avatar)}
-                <div style="min-width:0">
-                  <span class="stage-role-tag win">Projected Winner</span>
-                  <div class="stage-team-name">#${w.seed} ${escapeHtml(w.team_name)}</div>
-                  <div class="stage-team-sub">@${escapeHtml(w.manager)} · ${escapeHtml(w.record)} (${escapeHtml(w.streak)}) · ${fmt(w.pf)} PF</div>
-                </div>
-              </div>
-              <div class="stage-proj-score">
-                <strong>${fmt(w.projected_points)}</strong>
-                <span>Proj Final</span>
-              </div>
-            </div>
-            <div class="stage-team-row proj-loss">
-              <div class="stage-team-left">
-                ${avatarHtml(l.team_name, l.avatar)}
-                <div style="min-width:0">
-                  <span class="stage-role-tag loss">Projected Loser</span>
-                  <div class="stage-team-name">#${l.seed} ${escapeHtml(l.team_name)}</div>
-                  <div class="stage-team-sub">@${escapeHtml(l.manager)} · ${escapeHtml(l.record)} (${escapeHtml(l.streak)}) · ${fmt(l.pf)} PF</div>
-                </div>
-              </div>
-              <div class="stage-proj-score">
-                <strong>${fmt(l.projected_points)}</strong>
-                <span>Proj Final</span>
-              </div>
-            </div>
-            <div class="stage-scoreline">
-              <span>Projected Final: <strong>${escapeHtml(m.projected_score_line)}</strong></span>
-              <span>Margin: +${fmt(m.projected_margin)} pts</span>
-            </div>
-            <p class="stage-storyline">${escapeHtml(m.storyline)}</p>
-          </article>
-        `;
-      })
-      .join("");
-
-    document.getElementById("playoff-byes-grid").innerHTML = (ps.byes || [])
-      .map(
-        (b) => `
-        <div class="bye-card">
-          <div class="stage-team-left">
-            ${avatarHtml(b.team_name, b.avatar)}
-            <div style="min-width:0">
-              <div class="stage-team-name">#${b.seed} ${escapeHtml(b.team_name)} <span class="matchup-rec">(${escapeHtml(b.record)}, ${escapeHtml(b.streak)})</span></div>
-              <div class="stage-team-sub">${escapeHtml(b.note)}</div>
-            </div>
-          </div>
-          <span class="bye-badge">Round 1 Bye</span>
-        </div>
-      `
-      )
-      .join("");
   }
 
   async function init() {
@@ -848,9 +1039,18 @@
         `Updated ${updatedDate.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}`;
 
       const params = new URLSearchParams(window.location.search);
-      const reqWeek = Number(params.get("week"));
+      const reqParam = params.get("week");
+      const reqWeek = Number(reqParam);
       const validWeeks = new Set(state.data.weeks.map((w) => w.week));
-      state.selectedWeek = validWeeks.has(reqWeek) ? reqWeek : state.data.latest_week;
+      const hasChampMode = state.data.playoff_stage && state.data.playoff_stage.mode === "championship_week";
+
+      if (reqParam === "playoffs" && hasChampMode) {
+        state.selectedWeek = "playoffs";
+      } else if (validWeeks.has(reqWeek)) {
+        state.selectedWeek = reqWeek;
+      } else {
+        state.selectedWeek = hasChampMode ? "playoffs" : state.data.latest_week;
+      }
 
       bindEvents();
       renderCurrentWeek();
